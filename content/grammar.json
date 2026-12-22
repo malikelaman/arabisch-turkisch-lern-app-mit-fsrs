@@ -1,0 +1,526 @@
+[
+ {
+  "id": "artikel",
+  "title": "Artikel und Unbestimmtheit",
+  "intro": "Arabisch hat nur einen Artikel: الـ. Einen unbestimmten Artikel wie „ein“ gibt es nicht. Dafür steht am Wortende meist ein doppeltes Vokalzeichen, das Tanwin.",
+  "rules": [
+   {
+    "title": "Mit الـ bestimmt, mit Tanwin unbestimmt",
+    "text": "الـ vor dem Wort heißt „der, die, das“. Ohne Artikel endet das Wort meist auf -un, -an oder -in und ist unbestimmt. Beides zusammen gibt es nicht.",
+    "quran": {
+     "verse": "103:2",
+     "highlight": [
+      2,
+      4
+     ],
+     "note": "„der Mensch“ hat den Artikel, „(ein) Verlust“ hat Tanwin."
+    },
+    "msa": {
+     "ar": "هٰذَا كِتَابٌ، وَالْكِتَابُ جَدِيدٌ.",
+     "translit": "hāḏā kitābun, wa-l-kitābu ǧadīdun",
+     "de": "Das ist ein Buch, und das Buch ist neu."
+    }
+   },
+   {
+    "title": "Sonnen- und Mondbuchstaben",
+    "text": "Vor 14 Buchstaben, den Sonnenbuchstaben (z. B. ش, ر, س, ص, ن), wird das l des Artikels nicht gesprochen. Der folgende Buchstabe wird dafür verdoppelt. Vor den übrigen, den Mondbuchstaben, hört man das l.",
+    "quran": {
+     "verse": "1:6",
+     "highlight": [
+      2,
+      3
+     ],
+     "note": "Vor ص verschwindet das l (aṣ-ṣirāṭ), vor م bleibt es (al-mustaqīm)."
+    },
+    "msa": {
+     "ar": "الشَّمْسُ جَمِيلَةٌ وَالْقَمَرُ جَمِيلٌ.",
+     "translit": "aš-šamsu ǧamīlatun wa-l-qamaru ǧamīlun",
+     "de": "Die Sonne ist schön und der Mond ist schön."
+    }
+   },
+   {
+    "title": "Das Alif des Artikels fällt weg",
+    "text": "Steht vor dem Artikel ein anderes Wort, spricht man das a von „al-“ nicht. Geschrieben wird das Alif trotzdem.",
+    "quran": {
+     "verse": "1:4",
+     "highlight": [
+      2,
+      3
+     ],
+     "note": "Verbunden gelesen: yawmi d-dīn, nicht yawmi ad-dīn."
+    },
+    "msa": {
+     "ar": "أَنَا فِي الْبَيْتِ.",
+     "translit": "anā fi l-bayti",
+     "de": "Ich bin im Haus."
+    }
+   }
+  ],
+  "exercises": [
+   {
+    "id": "artikel-1",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Welches Wort ist unbestimmt?",
+    "answer": "كِتَابٌ",
+    "wrong": [
+     "الْكِتَابُ",
+     "الْبَيْتُ"
+    ],
+    "explanation": "كِتَابٌ hat keinen Artikel und endet auf Tanwin: „ein Buch“."
+   },
+   {
+    "id": "artikel-2",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Wie heißt „das Haus“?",
+    "answer": "الْبَيْتُ",
+    "wrong": [
+     "بَيْتٌ",
+     "الْبَيْتٌ"
+    ],
+    "explanation": "„Das“ verlangt den Artikel. Mit Artikel ist Tanwin nicht möglich, deshalb endet das Wort auf ein einfaches -u."
+   },
+   {
+    "id": "artikel-3",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Bei welchem Wort wird das l des Artikels nicht gesprochen?",
+    "answer": "الشَّمْسُ",
+    "wrong": [
+     "الْقَمَرُ",
+     "الْبَيْتُ"
+    ],
+    "explanation": "ش ist ein Sonnenbuchstabe: aš-šams. ق und ب sind Mondbuchstaben, dort hört man das l."
+   },
+   {
+    "id": "artikel-4",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Wie klingt der Artikel im markierten Wort?",
+    "quran": {
+     "verse": "1:3",
+     "highlight": [
+      1
+     ]
+    },
+    "answer": "ar-, mit verdoppeltem r",
+    "wrong": [
+     "al-, mit hörbarem l",
+     "a-, ohne Verdopplung"
+    ],
+    "explanation": "ر ist ein Sonnenbuchstabe. Das l wird an das r angeglichen: ar-raḥmān."
+   },
+   {
+    "id": "artikel-5",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Warum endet das markierte Wort auf Tanwin?",
+    "quran": {
+     "verse": "103:2",
+     "highlight": [
+      4
+     ]
+    },
+    "answer": "Weil es unbestimmt ist",
+    "wrong": [
+     "Weil es weiblich ist",
+     "Weil es im Plural steht"
+    ],
+    "explanation": "Ohne Artikel steht hier Tanwin: „(ein) Verlust“. Mit dem Geschlecht oder dem Plural hat das nichts zu tun."
+   },
+   {
+    "id": "artikel-6",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Wie heißt „ein Mann“?",
+    "answer": "رَجُلٌ",
+    "wrong": [
+     "الرَّجُلُ",
+     "الرَّجُلٌ"
+    ],
+    "explanation": "„Ein“ wird nicht mit einem eigenen Wort ausgedrückt: kein Artikel, dafür Tanwin."
+   },
+   {
+    "id": "artikel-7",
+    "topic": "artikel",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Wie liest man فِي الْبَيْتِ verbunden?",
+    "answer": "fi l-bayt",
+    "wrong": [
+     "fī al-bayt",
+     "fī bayt"
+    ],
+    "explanation": "Nach einem anderen Wort fällt das a des Artikels weg. Dabei wird auch das lange ī von فِي kurz gesprochen."
+   }
+  ]
+ },
+ {
+  "id": "geschlecht",
+  "title": "Geschlecht",
+  "intro": "Jedes Nomen ist maskulin oder feminin. Ein Neutrum gibt es nicht. Meist erkennst du das Geschlecht an der Endung.",
+  "rules": [
+   {
+    "title": "ة ist das Zeichen für feminin",
+    "text": "Endet ein Wort auf ة, ist es fast immer feminin. Ohne diese Endung ist es meist maskulin. Ausnahmen gibt es wenige, z. B. خَلِيفَة (Kalif, Nachfolger), das maskulin ist.",
+    "quran": {
+     "verse": "97:1",
+     "highlight": [
+      4
+     ],
+     "note": "„Nacht“ endet auf ة und ist feminin."
+    },
+    "msa": {
+     "ar": "الْمَدِينَةُ كَبِيرَةٌ.",
+     "translit": "al-madīnatu kabīratun",
+     "de": "Die Stadt ist groß."
+    }
+   },
+   {
+    "title": "Feminin ohne ة",
+    "text": "Einige Wörter sind feminin, ohne dass man es sieht: Sonne, Erde, Feuer, Seele und die meisten paarigen Körperteile wie Auge und Hand.",
+    "quran": {
+     "verse": "88:12",
+     "highlight": [
+      2,
+      3
+     ],
+     "note": "„Quelle“ (wörtlich auch „Auge“) ist feminin. Man erkennt es am Adjektiv danach, das auf ة endet."
+    },
+    "msa": {
+     "ar": "الشَّمْسُ طَالِعَةٌ.",
+     "translit": "aš-šamsu ṭāliʿatun",
+     "de": "Die Sonne ist aufgegangen."
+    }
+   },
+   {
+    "title": "Die Wörter ringsum passen sich an",
+    "text": "Adjektiv, Zeigewort und Verb richten sich nach dem Geschlecht: هٰذَا vor maskulinen, هٰذِهِ vor femininen Wörtern. Das Verb bekommt in der Vergangenheit die Endung ـَتْ.",
+    "quran": {
+     "verse": "99:1",
+     "highlight": [
+      2,
+      3
+     ],
+     "note": "„Erde“ ist feminin, deshalb endet das Verb davor auf ت. Das i dahinter hilft nur beim Verbinden."
+    },
+    "msa": {
+     "ar": "هٰذِهِ السَّيَّارَةُ جَدِيدَةٌ.",
+     "translit": "hāḏihi s-sayyāratu ǧadīdatun",
+     "de": "Dieses Auto ist neu."
+    }
+   }
+  ],
+  "exercises": [
+   {
+    "id": "geschlecht-1",
+    "topic": "geschlecht",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Welches Wort ist feminin?",
+    "answer": "مَدْرَسَةٌ",
+    "wrong": [
+     "كِتَابٌ",
+     "بَيْتٌ"
+    ],
+    "explanation": "مَدْرَسَةٌ (Schule) endet auf ة. Buch und Haus sind maskulin."
+   },
+   {
+    "id": "geschlecht-2",
+    "topic": "geschlecht",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Welches Wort ist feminin, obwohl es nicht auf ة endet?",
+    "answer": "شَمْسٌ",
+    "wrong": [
+     "قَمَرٌ",
+     "بَابٌ"
+    ],
+    "explanation": "Sonne ist feminin. قَمَرٌ (Mond) und بَابٌ (Tür) sind maskulin."
+   },
+   {
+    "id": "geschlecht-3",
+    "topic": "geschlecht",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "„Dieses Auto“: Was fehlt vor السَّيَّارَةُ?",
+    "answer": "هٰذِهِ",
+    "wrong": [
+     "هٰذَا",
+     "ذٰلِكَ"
+    ],
+    "explanation": "سَيَّارَةٌ ist feminin, also هٰذِهِ. هٰذَا (dieser) und ذٰلِكَ (jener) sind maskulin."
+   },
+   {
+    "id": "geschlecht-4",
+    "topic": "geschlecht",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Warum endet das markierte Adjektiv auf ة?",
+    "quran": {
+     "verse": "88:12",
+     "highlight": [
+      3
+     ]
+    },
+    "answer": "Weil „Quelle“ feminin ist",
+    "wrong": [
+     "Weil „Quelle“ im Plural steht",
+     "Weil es unbestimmt ist"
+    ],
+    "explanation": "Das Adjektiv richtet sich nach dem Nomen. عَيْن ist feminin, auch ohne eigenes ة."
+   },
+   {
+    "id": "geschlecht-5",
+    "topic": "geschlecht",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Wie heißt der Satz „Die Stadt ist groß“?",
+    "answer": "الْمَدِينَةُ كَبِيرَةٌ",
+    "wrong": [
+     "الْمَدِينَةُ كَبِيرٌ",
+     "الْمَدِينَةُ الْكَبِيرَةُ"
+    ],
+    "explanation": "Das Adjektiv muss feminin sein und ohne Artikel stehen. Mit Artikel hieße es „die große Stadt“."
+   },
+   {
+    "id": "geschlecht-6",
+    "topic": "geschlecht",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Woran erkennt man am markierten Verb, dass „die Erde“ feminin ist?",
+    "quran": {
+     "verse": "99:1",
+     "highlight": [
+      2
+     ]
+    },
+    "answer": "Am ت am Ende",
+    "wrong": [
+     "Am u am Anfang",
+     "Am doppelten ز und ل"
+    ],
+    "explanation": "In der Vergangenheit steht ـَتْ für „sie“ (feminin). Das u am Anfang zeigt das Passiv."
+   }
+  ]
+ },
+ {
+  "id": "plural",
+  "title": "Plural",
+  "intro": "Es gibt regelmäßige Plurale mit einer Endung und „gebrochene“ Plurale, bei denen sich das Wort im Inneren ändert. Für genau zwei gibt es eine eigene Form: den Dual.",
+  "rules": [
+   {
+    "title": "Maskulin: ـُونَ und ـِينَ",
+    "text": "Bei Gruppen von Menschen hängt man ـُونَ an, wenn das Wort Subjekt ist, sonst ـِينَ.",
+    "quran": {
+     "verse": "109:1",
+     "highlight": [
+      3
+     ],
+     "note": "„die Ungläubigen“ mit der Endung -ūna."
+    },
+    "msa": {
+     "ar": "الْمُعَلِّمُونَ فِي الْمَدْرَسَةِ.",
+     "translit": "al-muʿallimūna fi l-madrasati",
+     "de": "Die Lehrer sind in der Schule."
+    }
+   },
+   {
+    "title": "Feminin: ـَات",
+    "text": "Aus ة wird im regelmäßigen Plural ـَات.",
+    "quran": {
+     "verse": "103:3",
+     "highlight": [
+      5
+     ],
+     "note": "„die guten Taten“ mit der Endung -āt."
+    },
+    "msa": {
+     "ar": "السَّيَّارَاتُ فِي الشَّارِعِ.",
+     "translit": "as-sayyārātu fi š-šāriʿi",
+     "de": "Die Autos sind auf der Straße."
+    }
+   },
+   {
+    "title": "Gebrochener Plural",
+    "text": "Viele häufige Wörter ändern ihre Vokale: كِتَاب → كُتُب. Diese Formen lernt man am besten zusammen mit dem Wort. Im Türkischen kennst du solche Plurale, z. B. „evrak“ und „eşya“.",
+    "quran": {
+     "verse": "110:2",
+     "highlight": [
+      7
+     ],
+     "note": "„Scharen“; die Einzahl ist فَوْج."
+    },
+    "msa": {
+     "ar": "عِنْدِي كُتُبٌ كَثِيرَةٌ.",
+     "translit": "ʿindī kutubun kaṯīratun",
+     "de": "Ich habe viele Bücher."
+    }
+   },
+   {
+    "title": "Dinge im Plural gelten als feminin Singular",
+    "text": "Sind mehrere Dinge gemeint, also keine Menschen, steht das Adjektiv in der Regel im femininen Singular.",
+    "quran": {
+     "verse": "98:3",
+     "highlight": [
+      2,
+      3
+     ],
+     "note": "„Schriften“ ist Plural, das Adjektiv steht im femininen Singular."
+    },
+    "msa": {
+     "ar": "الْبُيُوتُ قَدِيمَةٌ.",
+     "translit": "al-buyūtu qadīmatun",
+     "de": "Die Häuser sind alt."
+    }
+   },
+   {
+    "title": "Genau zwei: der Dual",
+    "text": "Für zwei Dinge hängt man ـَانِ an, wenn das Wort Subjekt ist, sonst ـَيْنِ.",
+    "quran": {
+     "verse": "90:8",
+     "highlight": [
+      4
+     ],
+     "note": "„zwei Augen“ mit der Endung -ayni."
+    },
+    "msa": {
+     "ar": "فِي الْغُرْفَةِ بَابَانِ.",
+     "translit": "fi l-ġurfati bābāni",
+     "de": "Im Zimmer sind zwei Türen."
+    }
+   }
+  ],
+  "exercises": [
+   {
+    "id": "plural-1",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "مُعَلِّمٌ (Lehrer): Wie heißt „Lehrer“ im Plural als Subjekt?",
+    "answer": "مُعَلِّمُونَ",
+    "wrong": [
+     "مُعَلِّمَانِ",
+     "مُعَلِّمَةٌ"
+    ],
+    "explanation": "Bei Menschen ist die Pluralendung ـُونَ. مُعَلِّمَانِ sind genau zwei, مُعَلِّمَةٌ ist eine Lehrerin."
+   },
+   {
+    "id": "plural-2",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "سَيَّارَةٌ (Auto): Wie heißt der Plural?",
+    "answer": "سَيَّارَاتٌ",
+    "wrong": [
+     "سَيَّارُونَ",
+     "سَيَّارَتَانِ"
+    ],
+    "explanation": "Aus ة wird ـَات. سَيَّارَتَانِ wären genau zwei Autos."
+   },
+   {
+    "id": "plural-3",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Welches Wort ist ein gebrochener Plural?",
+    "answer": "كُتُبٌ",
+    "wrong": [
+     "مُسْلِمُونَ",
+     "كَلِمَاتٌ"
+    ],
+    "explanation": "كُتُبٌ ändert die Vokale im Inneren. Die anderen beiden haben eine regelmäßige Pluralendung."
+   },
+   {
+    "id": "plural-4",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Warum endet das markierte Wort auf -īna und nicht auf -ūna?",
+    "quran": {
+     "verse": "1:2",
+     "highlight": [
+      4
+     ]
+    },
+    "answer": "Weil es nicht Subjekt ist, sondern im Genitiv steht",
+    "wrong": [
+     "Weil es feminin ist",
+     "Weil genau zwei gemeint sind"
+    ],
+    "explanation": "„Herr der Welten“: Nach „Herr“ steht der Genitiv, daher ـِينَ."
+   },
+   {
+    "id": "plural-5",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Wie heißt der Satz „Die Häuser sind alt“?",
+    "answer": "الْبُيُوتُ قَدِيمَةٌ",
+    "wrong": [
+     "الْبُيُوتُ قَدِيمُونَ",
+     "الْبُيُوتُ قَدِيمٌ"
+    ],
+    "explanation": "Häuser sind Dinge. Ihr Plural gilt als femininer Singular, daher das Adjektiv mit ة."
+   },
+   {
+    "id": "plural-6",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Wie heißt „zwei Bücher“ als Subjekt?",
+    "answer": "كِتَابَانِ",
+    "wrong": [
+     "كُتُبٌ",
+     "كِتَابٌ"
+    ],
+    "explanation": "Für genau zwei gibt es den Dual auf ـَانِ. كُتُبٌ sind drei oder mehr."
+   },
+   {
+    "id": "plural-7",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "ar",
+    "prompt": "Wie heißt die Einzahl des markierten Wortes?",
+    "quran": {
+     "verse": "110:2",
+     "highlight": [
+      7
+     ]
+    },
+    "answer": "فَوْجٌ",
+    "wrong": [
+     "فَجْرٌ",
+     "وَجْهٌ"
+    ],
+    "explanation": "Die Einzahl hat dieselben Wurzelbuchstaben: ف و ج. فَجْرٌ ist die Morgendämmerung, وَجْهٌ das Gesicht."
+   },
+   {
+    "id": "plural-8",
+    "topic": "plural",
+    "kind": "choice",
+    "lang": "de",
+    "prompt": "Wie viele Augen sind mit dem markierten Wort gemeint?",
+    "quran": {
+     "verse": "90:8",
+     "highlight": [
+      4
+     ]
+    },
+    "answer": "Genau zwei",
+    "wrong": [
+     "Eines",
+     "Drei oder mehr"
+    ],
+    "explanation": "Die Endung ـَيْنِ ist der Dual, also genau zwei."
+   }
+  ]
+ }
+]

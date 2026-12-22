@@ -1,0 +1,623 @@
+[
+ {
+  "id": "wa",
+  "key": "و|P|",
+  "ar": "وَ",
+  "translit": "wa",
+  "de": "und",
+  "note": "Steht vor Schwüren auch für „bei …!“, z. B. „Bei der Zeit!“",
+  "example": "95:2",
+  "turkish": [
+   {
+    "word": "ve",
+    "kind": "verwandt",
+    "note": "Gleiches Wort, gleiche Bedeutung: „und“."
+   }
+  ]
+ },
+ {
+  "id": "al",
+  "key": "ال|P|",
+  "ar": "الـ",
+  "translit": "al-",
+  "de": "der, die, das",
+  "note": "Der Artikel. Er wird direkt an das Wort geschrieben.",
+  "example": "1:2",
+  "turkish": [
+   {
+    "word": "elhamdülillah",
+    "kind": "verwandt",
+    "note": "Der Artikel steckt im ersten Teil: el-hamd, „das Lob“."
+   }
+  ]
+ },
+ {
+  "id": "min",
+  "key": "مِن|P|",
+  "ar": "مِنْ",
+  "translit": "min",
+  "de": "von, aus",
+  "note": "Auch „als“ beim Vergleich (größer als …).",
+  "example": "113:2"
+ },
+ {
+  "id": "fa",
+  "key": "ف|P|",
+  "ar": "فَ",
+  "translit": "fa",
+  "de": "und dann, so, da",
+  "note": "Verbindet enger als وَ: Das Zweite folgt direkt auf das Erste.",
+  "example": "74:2"
+ },
+ {
+  "id": "li",
+  "key": "لِ|P|",
+  "ar": "لِ",
+  "translit": "li",
+  "de": "für; gehört zu; damit",
+  "note": "Vor Nomen „für“ oder Besitz, vor Verben „damit“. Vor Pronomen-Endungen lautet es la-.",
+  "example": "1:2"
+ },
+ {
+  "id": "allah",
+  "key": "اللَّه|N|أله",
+  "ar": "اللّٰه",
+  "translit": "allāh",
+  "de": "Gott (Allah)",
+  "example": "112:1",
+  "turkish": [
+   {
+    "word": "Allah",
+    "kind": "verwandt",
+    "note": "Gleiches Wort."
+   }
+  ]
+ },
+ {
+  "id": "bi",
+  "key": "ب|P|",
+  "ar": "بِ",
+  "translit": "bi",
+  "de": "mit, durch, in (Mittel oder Verbindung)",
+  "note": "Viele Verben verlangen بِ, z. B. „glauben an“.",
+  "example": "1:1",
+  "turkish": [
+   {
+    "word": "bilhassa",
+    "kind": "verwandt",
+    "note": "Aus bi + al-ḫāṣṣa; heißt „besonders“."
+   }
+  ]
+ },
+ {
+  "id": "la",
+  "key": "لا|P|",
+  "ar": "لَا",
+  "translit": "lā",
+  "de": "nein; nicht (vor Verb in der Gegenwart); kein",
+  "note": "Auch für Verbote: „tu nicht …!“",
+  "example": "109:2",
+  "turkish": [
+   {
+    "word": "lakayıt",
+    "kind": "verwandt",
+    "note": "Aus lā + qayd, „ohne Bindung“; heißt „gleichgültig“."
+   }
+  ]
+ },
+ {
+  "id": "fi",
+  "key": "فِي|P|",
+  "ar": "فِي",
+  "translit": "fī",
+  "de": "in, an (Ort oder Zeit)",
+  "example": "69:22",
+  "turkish": [
+   {
+    "word": "filhakika",
+    "kind": "verwandt",
+    "note": "Aus fī + al-ḥaqīqa; heißt „in Wahrheit, tatsächlich“ (gehoben)."
+   }
+  ]
+ },
+ {
+  "id": "inna",
+  "key": "إِنّ|P|",
+  "ar": "إِنَّ",
+  "translit": "inna",
+  "de": "wahrlich, gewiss (betont den ganzen Satz)",
+  "note": "Das folgende Nomen steht im Akkusativ.",
+  "example": "103:2"
+ },
+ {
+  "id": "qala",
+  "key": "قالَ|V|قول",
+  "ar": "قَالَ",
+  "translit": "qāla",
+  "de": "sagen",
+  "note": "Die Grundform ist wörtlich „er sagte“. قُلْ heißt „sag!“.",
+  "example": "112:1",
+  "turkish": [
+   {
+    "word": "kılükal",
+    "kind": "verwandt",
+    "note": "Aus qīla wa-qāla, „es wurde gesagt und er sagte“; heißt „Gerede, Klatsch“."
+   }
+  ]
+ },
+ {
+  "id": "ma-rel",
+  "key": "ما|N|",
+  "ar": "مَا",
+  "translit": "mā",
+  "de": "was (fragend oder: das, was)",
+  "note": "Gleich geschrieben wie das verneinende مَا. Nur der Satz zeigt den Unterschied.",
+  "example": "109:2"
+ },
+ {
+  "id": "alladhi",
+  "key": "الَّذِي|N|",
+  "ar": "الَّذِي",
+  "translit": "allaḏī",
+  "de": "der, welcher (Relativpronomen)",
+  "note": "Plural: الَّذِينَ, „diejenigen, die“. Weiblich: الَّتِي.",
+  "example": "87:2"
+ },
+ {
+  "id": "ala",
+  "key": "عَلَى|P|",
+  "ar": "عَلَى",
+  "translit": "ʿalā",
+  "de": "auf, über; gegen",
+  "note": "Mit Endung wird es zu عَلَيْـ, z. B. „auf ihnen“.",
+  "example": "36:4",
+  "turkish": [
+   {
+    "word": "alelacele",
+    "kind": "verwandt",
+    "note": "Aus ʿalā + al-ʿaǧala; heißt „in aller Eile“."
+   }
+  ]
+ },
+ {
+  "id": "kana",
+  "key": "كانَ|V|كون",
+  "ar": "كَانَ",
+  "translit": "kāna",
+  "de": "sein (er war)",
+  "note": "Über Gott bedeutet es auch „ist (von jeher)“.",
+  "example": "78:17",
+  "turkish": [
+   {
+    "word": "kâinat",
+    "kind": "verwandt",
+    "note": "Von derselben Wurzel: „alles Seiende“, das Universum."
+   }
+  ]
+ },
+ {
+  "id": "dha",
+  "key": "ذا|N|",
+  "ar": "ذَا",
+  "translit": "ḏā",
+  "de": "dieser, jener (Zeigewort)",
+  "note": "Kommt in Zusammensetzungen vor: هٰذَا „dieser“, ذٰلِكَ „jener“, أُولٰئِكَ „jene (Plural)“.",
+  "example": "95:3"
+ },
+ {
+  "id": "la-emph",
+  "key": "لَ|P|",
+  "ar": "لَـ",
+  "translit": "la-",
+  "de": "wahrlich, ganz gewiss (Vorsilbe zur Verstärkung)",
+  "note": "Folgt oft auf إِنَّ. Nicht mit لِ „für“ verwechseln.",
+  "example": "103:2"
+ },
+ {
+  "id": "rabb",
+  "key": "رَبّ|N|ربب",
+  "ar": "رَبّ",
+  "translit": "rabb",
+  "de": "Herr (Gott als Herr und Versorger)",
+  "example": "1:2",
+  "turkish": [
+   {
+    "word": "Rab",
+    "kind": "verwandt",
+    "note": "Gleiche Bedeutung: Gott als Herr."
+   }
+  ]
+ },
+ {
+  "id": "ma-neg",
+  "key": "ما|P|",
+  "ar": "مَا",
+  "translit": "mā",
+  "de": "nicht (Verneinung, vor allem der Vergangenheit)",
+  "note": "Gleich geschrieben wie مَا „was“.",
+  "example": "86:14"
+ },
+ {
+  "id": "man",
+  "key": "مَن|N|",
+  "ar": "مَنْ",
+  "translit": "man",
+  "de": "wer (fragend oder: derjenige, der)",
+  "note": "Nicht mit مِنْ „von“ verwechseln.",
+  "example": "87:14"
+ },
+ {
+  "id": "ila",
+  "key": "إِلَى|P|",
+  "ar": "إِلَى",
+  "translit": "ilā",
+  "de": "zu, nach, bis (Richtung)",
+  "example": "94:8",
+  "turkish": [
+   {
+    "word": "ilelebet",
+    "kind": "verwandt",
+    "note": "Aus ilā + al-abad, „bis in Ewigkeit“; heißt „für immer“."
+   }
+  ]
+ },
+ {
+  "id": "in",
+  "key": "إِن|P|",
+  "ar": "إِنْ",
+  "translit": "in",
+  "de": "wenn, falls (offen, ob es eintritt)",
+  "note": "Vor إِلَّا heißt es „nicht … außer“, also „nur“.",
+  "example": "87:9"
+ },
+ {
+  "id": "illa",
+  "key": "إِلّا|P|",
+  "ar": "إِلَّا",
+  "translit": "illā",
+  "de": "außer",
+  "example": "73:2",
+  "turkish": [
+   {
+    "word": "illa",
+    "kind": "falscher-freund",
+    "note": "Im heutigen Türkisch meist „unbedingt, auf jeden Fall“, nicht „außer“."
+   }
+  ]
+ },
+ {
+  "id": "an",
+  "key": "أَن|P|",
+  "ar": "أَنْ",
+  "translit": "an",
+  "de": "dass, zu (vor einem Verb)",
+  "note": "Entspricht oft dem deutschen „zu“: „er will, dass ich …“.",
+  "example": "74:15"
+ },
+ {
+  "id": "amana",
+  "key": "آمَنَ|V|أمن",
+  "ar": "آمَنَ",
+  "translit": "āmana",
+  "de": "glauben",
+  "note": "Mit بِ: „glauben an“.",
+  "example": "103:3",
+  "turkish": [
+   {
+    "word": "iman",
+    "kind": "verwandt",
+    "note": "Glaube. Auch „mümin“ (gläubig) kommt von dieser Wurzel."
+   }
+  ]
+ },
+ {
+  "id": "a-frage",
+  "key": "أ|N|",
+  "ar": "أَ",
+  "translit": "a",
+  "de": "Fragepartikel (Ja-Nein-Frage)",
+  "note": "Wird vorn an das erste Wort gehängt. Entspricht türkisch mi/mı.",
+  "example": "107:1"
+ },
+ {
+  "id": "yawm",
+  "key": "يَوْم|N|يوم",
+  "ar": "يَوْم",
+  "translit": "yawm",
+  "de": "Tag",
+  "example": "1:4",
+  "turkish": [
+   {
+    "word": "yevmiye",
+    "kind": "verwandt",
+    "note": "Tagelohn, also das Geld für einen Tag."
+   }
+  ]
+ },
+ {
+  "id": "an-von",
+  "key": "عَن|P|",
+  "ar": "عَنْ",
+  "translit": "ʿan",
+  "de": "von … weg, über (ein Thema)",
+  "example": "78:2"
+ },
+ {
+  "id": "ard",
+  "key": "أَرْض|N|أرض",
+  "ar": "أَرْض",
+  "translit": "arḍ",
+  "de": "Erde, Land",
+  "note": "Weiblich, obwohl das Wort nicht auf ة endet.",
+  "example": "99:1",
+  "turkish": [
+   {
+    "word": "arz",
+    "kind": "verwandt",
+    "note": "Gehobenes Wort für die Erde. „Arz etmek“ (vorlegen) hat eine andere Wurzel."
+   }
+  ]
+ },
+ {
+  "id": "qad",
+  "key": "قَد|P|",
+  "ar": "قَدْ",
+  "translit": "qad",
+  "de": "bereits, gewiss (vor einem Verb)",
+  "note": "Vor der Vergangenheit: Es ist wirklich geschehen.",
+  "example": "91:9"
+ },
+ {
+  "id": "idha",
+  "key": "إِذا|N|",
+  "ar": "إِذَا",
+  "translit": "iḏā",
+  "de": "wenn, sobald (es wird eintreten)",
+  "note": "Anders als إِنْ: Hier gilt das Ereignis als sicher.",
+  "example": "110:1"
+ },
+ {
+  "id": "qawm",
+  "key": "قَوْم|N|قوم",
+  "ar": "قَوْم",
+  "translit": "qawm",
+  "de": "Volk, Leute",
+  "example": "26:117",
+  "turkish": [
+   {
+    "word": "kavim",
+    "kind": "verwandt",
+    "note": "Volk, Volksstamm (meist für Völker der Geschichte)."
+   }
+  ]
+ },
+ {
+  "id": "aya",
+  "key": "آيَة|N|أيي",
+  "ar": "آيَة",
+  "translit": "āya",
+  "de": "Zeichen; Koranvers",
+  "example": "26:2",
+  "turkish": [
+   {
+    "word": "ayet",
+    "kind": "verwandt",
+    "note": "Koranvers. Die Grundbedeutung „Zeichen“ ist im Türkischen kaum noch üblich."
+   }
+  ]
+ },
+ {
+  "id": "alima",
+  "key": "عَلِمَ|V|علم",
+  "ar": "عَلِمَ",
+  "translit": "ʿalima",
+  "de": "wissen",
+  "example": "102:3",
+  "turkish": [
+   {
+    "word": "ilim",
+    "kind": "verwandt",
+    "note": "Wissen, Wissenschaft. Auch „âlim“ (Gelehrter) und „malum“ (bekannt)."
+   }
+  ]
+ },
+ {
+  "id": "anna",
+  "key": "أَنّ|P|",
+  "ar": "أَنَّ",
+  "translit": "anna",
+  "de": "dass (vor einem Nomen oder Pronomen)",
+  "note": "Verwandt mit إِنَّ. Das folgende Nomen steht im Akkusativ.",
+  "example": "99:5"
+ },
+ {
+  "id": "ya",
+  "key": "ي|P|",
+  "ar": "يَا",
+  "translit": "yā",
+  "de": "o …! (Anrede)",
+  "note": "Oft als يَا أَيُّهَا vor Wörtern mit Artikel.",
+  "example": "109:1",
+  "turkish": [
+   {
+    "word": "ya",
+    "kind": "verwandt",
+    "note": "In Anrufungen wie „ya Rab“ dasselbe Wort."
+   }
+  ]
+ },
+ {
+  "id": "kull",
+  "key": "كُلّ|N|كلل",
+  "ar": "كُلّ",
+  "translit": "kull",
+  "de": "jeder, alle, ganz",
+  "note": "Vor unbestimmtem Nomen „jeder“, vor bestimmtem „alle, ganz“.",
+  "example": "104:1",
+  "turkish": [
+   {
+    "word": "külliyat",
+    "kind": "verwandt",
+    "note": "Gesamtwerk, also „alle Werke“ eines Autors."
+   }
+  ]
+ },
+ {
+  "id": "lam",
+  "key": "لَم|P|",
+  "ar": "لَمْ",
+  "translit": "lam",
+  "de": "nicht (Verneinung der Vergangenheit)",
+  "note": "Das Verb danach hat Gegenwartsform, die Bedeutung ist Vergangenheit.",
+  "example": "112:3"
+ },
+ {
+  "id": "jaala",
+  "key": "جَعَلَ|V|جعل",
+  "ar": "جَعَلَ",
+  "translit": "ǧaʿala",
+  "de": "machen (zu etwas)",
+  "example": "78:10"
+ },
+ {
+  "id": "thumma",
+  "key": "ثُمّ|P|",
+  "ar": "ثُمَّ",
+  "translit": "ṯumma",
+  "de": "dann, danach (mit Abstand)",
+  "note": "Mehr zeitlicher Abstand als bei فَ.",
+  "example": "102:4"
+ },
+ {
+  "id": "rasul",
+  "key": "رَسُول|N|رسل",
+  "ar": "رَسُول",
+  "translit": "rasūl",
+  "de": "Gesandter",
+  "example": "26:107",
+  "turkish": [
+   {
+    "word": "resul",
+    "kind": "verwandt",
+    "note": "Gesandter, Prophet."
+   }
+  ]
+ },
+ {
+  "id": "adhab",
+  "key": "عَذاب|N|عذب",
+  "ar": "عَذَاب",
+  "translit": "ʿaḏāb",
+  "de": "Strafe, Qual",
+  "example": "84:24",
+  "turkish": [
+   {
+    "word": "azap",
+    "kind": "verwandt",
+    "note": "Qual, Pein; im religiösen Sinn auch Strafe."
+   }
+  ]
+ },
+ {
+  "id": "sama",
+  "key": "سَماء|N|سمو",
+  "ar": "سَمَاء",
+  "translit": "samāʾ",
+  "de": "Himmel",
+  "note": "Plural: سَمَاوَات.",
+  "example": "84:1",
+  "turkish": [
+   {
+    "word": "sema",
+    "kind": "verwandt",
+    "note": "Gehobenes Wort für Himmel. „Sema“ als Drehtanz der Derwische kommt von einer anderen Wurzel."
+   }
+  ]
+ },
+ {
+  "id": "idh",
+  "key": "إِذ|N|",
+  "ar": "إِذْ",
+  "translit": "iḏ",
+  "de": "als, damals als (Vergangenheit)",
+  "note": "Blickt zurück, während إِذَا nach vorn blickt.",
+  "example": "37:84"
+ },
+ {
+  "id": "nafs",
+  "key": "نَفْس|N|نفس",
+  "ar": "نَفْس",
+  "translit": "nafs",
+  "de": "Seele, Selbst, Person",
+  "note": "Weiblich. Mit Endung heißt es auch „sich selbst“.",
+  "example": "81:14",
+  "turkish": [
+   {
+    "word": "nefis",
+    "kind": "falscher-freund",
+    "note": "Im Türkischen vor allem „Ego, Begierde“. „Nefis“ als „köstlich“ ist ein anderes Wort derselben Wurzel."
+   }
+  ]
+ },
+ {
+  "id": "kafara",
+  "key": "كَفَرَ|V|كفر",
+  "ar": "كَفَرَ",
+  "translit": "kafara",
+  "de": "nicht glauben, leugnen",
+  "example": "84:22",
+  "turkish": [
+   {
+    "word": "kâfir",
+    "kind": "verwandt",
+    "note": "Ungläubiger."
+   },
+   {
+    "word": "küfür",
+    "kind": "falscher-freund",
+    "note": "Im Alltag „Schimpfwort“; die arabische Bedeutung ist „Unglaube“."
+   }
+  ]
+ },
+ {
+  "id": "ka",
+  "key": "ك|P|",
+  "ar": "كَ",
+  "translit": "ka",
+  "de": "wie (Vergleich)",
+  "note": "Wird vorn an das Nomen gehängt.",
+  "example": "105:5"
+ },
+ {
+  "id": "shay",
+  "key": "شَىْء|N|شيأ",
+  "ar": "شَيْء",
+  "translit": "šayʾ",
+  "de": "Sache, Ding, etwas",
+  "example": "54:49",
+  "turkish": [
+   {
+    "word": "şey",
+    "kind": "verwandt",
+    "note": "Gleiches Wort: „Ding, Sache“."
+   }
+  ]
+ },
+ {
+  "id": "aw",
+  "key": "أَو|P|",
+  "ar": "أَوْ",
+  "translit": "aw",
+  "de": "oder",
+  "example": "77:6"
+ },
+ {
+  "id": "jaa",
+  "key": "جاءَ|V|جيأ",
+  "ar": "جَاءَ",
+  "translit": "ǧāʾa",
+  "de": "kommen",
+  "note": "Mit بِ: „bringen“ (kommen mit).",
+  "example": "110:1"
+ }
+]

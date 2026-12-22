@@ -1,0 +1,5320 @@
+{
+ "verses": {
+  "1:1": {
+   "tokens": [
+    {
+     "t": "بِسۡمِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱللَّهِ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلرَّحۡمَٰنِ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلرَّحِيمِ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "سۡمِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "اسْم",
+      "root": "سمو",
+      "key": "اسْم|N|سمو"
+     }
+    ],
+    [
+     {
+      "text": "ٱللَّهِ",
+      "label": "Eigenname, Genitiv",
+      "lemma": "اللَّه",
+      "root": "أله",
+      "key": "اللَّه|N|أله"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "رَّحۡمَٰنِ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv",
+      "lemma": "رَحْمٰن",
+      "root": "رحم",
+      "key": "رَحْمٰن|N|رحم"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "رَّحِيمِ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv",
+      "lemma": "رَحِيم",
+      "root": "رحم",
+      "key": "رَحِيم|N|رحم"
+     }
+    ]
+   ]
+  },
+  "1:2": {
+   "tokens": [
+    {
+     "t": "ٱلۡحَمۡدُ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لِلَّهِ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "رَبِّ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡعَٰلَمِينَ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "حَمۡدُ",
+      "label": "Nomen, maskulin, Nominativ",
+      "lemma": "حَمْد",
+      "root": "حمد",
+      "key": "حَمْد|N|حمد"
+     }
+    ],
+    [
+     {
+      "text": "لِ",
+      "label": "Präposition",
+      "lemma": "ل",
+      "key": "لِ|P|"
+     },
+     {
+      "text": "لَّهِ",
+      "label": "Eigenname, Genitiv",
+      "lemma": "اللَّه",
+      "root": "أله",
+      "key": "اللَّه|N|أله"
+     }
+    ],
+    [
+     {
+      "text": "رَبِّ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "رَبّ",
+      "root": "ربب",
+      "key": "رَبّ|N|ربب"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "عَٰلَمِينَ",
+      "label": "Nomen, maskulin, Plural, Genitiv",
+      "lemma": "عالَم",
+      "root": "علم",
+      "key": "عالَم|N|علم"
+     }
+    ]
+   ]
+  },
+  "1:3": {
+   "tokens": [
+    {
+     "t": "ٱلرَّحۡمَٰنِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلرَّحِيمِ",
+     "w": 2
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "رَّحۡمَٰنِ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv",
+      "lemma": "رَحْمٰن",
+      "root": "رحم",
+      "key": "رَحْمٰن|N|رحم"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "رَّحِيمِ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv",
+      "lemma": "رَحِيم",
+      "root": "رحم",
+      "key": "رَحِيم|N|رحم"
+     }
+    ]
+   ]
+  },
+  "1:4": {
+   "tokens": [
+    {
+     "t": "مَٰلِكِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يَوۡمِ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلدِّينِ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "مَٰلِكِ",
+      "label": "Partizip Aktiv, maskulin, Genitiv",
+      "lemma": "مالِك",
+      "root": "ملك",
+      "key": "مالِك|N|ملك"
+     }
+    ],
+    [
+     {
+      "text": "يَوۡمِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "يَوْم",
+      "root": "يوم",
+      "key": "يَوْم|N|يوم"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "دِّينِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "دِين",
+      "root": "دين",
+      "key": "دِين|N|دين"
+     }
+    ]
+   ]
+  },
+  "1:5": {
+   "tokens": [
+    {
+     "t": "إِيَّاكَ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نَعۡبُدُ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَإِيَّاكَ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نَسۡتَعِينُ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِيَّاكَ",
+      "label": "Pronomen, 2. Person, maskulin, Singular",
+      "lemma": "إِيّا",
+      "key": "إِيّا|N|"
+     }
+    ],
+    [
+     {
+      "text": "نَعۡبُدُ",
+      "label": "Verb, Gegenwart, 1. Person, Plural",
+      "lemma": "عَبَدَ",
+      "root": "عبد",
+      "key": "عَبَدَ|V|عبد"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "إِيَّاكَ",
+      "label": "Pronomen, 2. Person, maskulin, Singular",
+      "lemma": "إِيّا",
+      "key": "إِيّا|N|"
+     }
+    ],
+    [
+     {
+      "text": "نَسۡتَعِينُ",
+      "label": "Verb, Gegenwart, 1. Person, Plural, Stamm X",
+      "lemma": "اسْتَعِينُ",
+      "root": "عون",
+      "key": "اسْتَعِينُ|V|عون"
+     }
+    ]
+   ]
+  },
+  "1:6": {
+   "tokens": [
+    {
+     "t": "ٱهۡدِنَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلصِّرَٰطَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡمُسۡتَقِيمَ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "ٱهۡدِ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular",
+      "lemma": "هَدَى",
+      "root": "هدي",
+      "key": "هَدَى|V|هدي"
+     },
+     {
+      "text": "نَا",
+      "label": "Pronomen-Endung, 1. Person, Plural"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "صِّرَٰطَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "صِراط",
+      "root": "صرط",
+      "key": "صِراط|N|صرط"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "مُسۡتَقِيمَ",
+      "label": "Adjektiv (Partizip Aktiv), maskulin, Akkusativ, Stamm X",
+      "lemma": "مُسْتَقِيم",
+      "root": "قوم",
+      "key": "مُسْتَقِيم|N|قوم"
+     }
+    ]
+   ]
+  },
+  "1:7": {
+   "tokens": [
+    {
+     "t": "صِرَٰطَ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلَّذِينَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَنۡعَمۡتَ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "عَلَيۡهِمۡ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "غَيۡرِ",
+     "w": 5
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡمَغۡضُوبِ",
+     "w": 6
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "عَلَيۡهِمۡ",
+     "w": 7
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَلَا",
+     "w": 8
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلضَّآلِّينَ",
+     "w": 9
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "صِرَٰطَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "صِراط",
+      "root": "صرط",
+      "key": "صِراط|N|صرط"
+     }
+    ],
+    [
+     {
+      "text": "ٱلَّذِينَ",
+      "label": "Relativpronomen, maskulin, Plural",
+      "lemma": "الَّذِي",
+      "key": "الَّذِي|N|"
+     }
+    ],
+    [
+     {
+      "text": "أَنۡعَمۡ",
+      "label": "Verb, Vergangenheit, 2. Person, maskulin, Singular, Stamm IV",
+      "lemma": "أَنْعَمَ",
+      "root": "نعم",
+      "key": "أَنْعَمَ|V|نعم"
+     },
+     {
+      "text": "تَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "عَلَيۡ",
+      "label": "Präposition",
+      "lemma": "عَلَى",
+      "key": "عَلَى|P|"
+     },
+     {
+      "text": "هِمۡ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "غَيۡرِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "غَيْر",
+      "root": "غير",
+      "key": "غَيْر|N|غير"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "مَغۡضُوبِ",
+      "label": "Partizip Passiv, maskulin, Genitiv",
+      "lemma": "مَغْضُوب",
+      "root": "غضب",
+      "key": "مَغْضُوب|N|غضب"
+     }
+    ],
+    [
+     {
+      "text": "عَلَيۡ",
+      "label": "Präposition",
+      "lemma": "عَلَى",
+      "key": "عَلَى|P|"
+     },
+     {
+      "text": "هِمۡ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "لَا",
+      "label": "Verneinung",
+      "lemma": "لا",
+      "key": "لا|P|"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "ضَّآلِّينَ",
+      "label": "Partizip Aktiv, maskulin, Plural, Genitiv",
+      "lemma": "ضالّ",
+      "root": "ضلل",
+      "key": "ضالّ|N|ضلل"
+     }
+    ]
+   ]
+  },
+  "26:2": {
+   "tokens": [
+    {
+     "t": "تِلۡكَ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ءَايَٰتُ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡكِتَٰبِ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡمُبِينِ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "تِ",
+      "label": "Zeigewort, feminin, Singular",
+      "lemma": "ذا",
+      "key": "ذا|N|"
+     },
+     {
+      "text": "لۡ",
+      "label": "Teil des Zeigeworts (Ferne)",
+      "lemma": "ل"
+     },
+     {
+      "text": "كَ",
+      "label": "Teil des Zeigeworts"
+     }
+    ],
+    [
+     {
+      "text": "ءَايَٰتُ",
+      "label": "Nomen, feminin, Plural, Nominativ",
+      "lemma": "آيَة",
+      "root": "أيي",
+      "key": "آيَة|N|أيي"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "كِتَٰبِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "كِتاب",
+      "root": "كتب",
+      "key": "كِتاب|N|كتب"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "مُبِينِ",
+      "label": "Partizip Aktiv, maskulin, Genitiv, Stamm IV",
+      "lemma": "مُبِين",
+      "root": "بين",
+      "key": "مُبِين|N|بين"
+     }
+    ]
+   ]
+  },
+  "26:107": {
+   "tokens": [
+    {
+     "t": "إِنِّي",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لَكُمۡ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "رَسُولٌ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَمِينٞ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِنِّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "إِنّ",
+      "key": "إِنّ|P|"
+     },
+     {
+      "text": "ي",
+      "label": "Pronomen-Endung, 1. Person, Singular"
+     }
+    ],
+    [
+     {
+      "text": "لَ",
+      "label": "Präposition",
+      "lemma": "ل",
+      "key": "لِ|P|"
+     },
+     {
+      "text": "كُمۡ",
+      "label": "Pronomen, 2. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "رَسُولٌ",
+      "label": "Nomen, maskulin, Nominativ, unbestimmt",
+      "lemma": "رَسُول",
+      "root": "رسل",
+      "key": "رَسُول|N|رسل"
+     }
+    ],
+    [
+     {
+      "text": "أَمِينٞ",
+      "label": "Adjektiv, maskulin, Singular, Nominativ, unbestimmt",
+      "lemma": "أَمِين",
+      "root": "أمن",
+      "key": "أَمِين|N|أمن"
+     }
+    ]
+   ]
+  },
+  "26:117": {
+   "tokens": [
+    {
+     "t": "قَالَ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "رَبِّ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "إِنَّ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "قَوۡمِي",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كَذَّبُونِ",
+     "w": 5
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قَالَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "قالَ",
+      "root": "قول",
+      "key": "قالَ|V|قول"
+     }
+    ],
+    [
+     {
+      "label": "Nomen, maskulin, Nominativ",
+      "lemma": "رَبّ",
+      "root": "ربب",
+      "key": "رَبّ|N|ربب"
+     },
+     {
+      "label": "Pronomen-Endung, 1. Person, Singular"
+     }
+    ],
+    [
+     {
+      "text": "إِنَّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "إِنّ",
+      "key": "إِنّ|P|"
+     }
+    ],
+    [
+     {
+      "text": "قَوۡمِ",
+      "label": "Nomen, maskulin, Nominativ",
+      "lemma": "قَوْم",
+      "root": "قوم",
+      "key": "قَوْم|N|قوم"
+     },
+     {
+      "text": "ي",
+      "label": "Pronomen-Endung, 1. Person, Singular"
+     }
+    ],
+    [
+     {
+      "text": "كَذَّبُ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Plural, Stamm II",
+      "lemma": "كَذَّبَ",
+      "root": "كذب",
+      "key": "كَذَّبَ|V|كذب"
+     },
+     {
+      "text": "و",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     },
+     {
+      "text": "نِ",
+      "label": "Pronomen-Endung, 1. Person, Singular"
+     }
+    ]
+   ]
+  },
+  "36:4": {
+   "tokens": [
+    {
+     "t": "عَلَىٰ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "صِرَٰطٖ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مُّسۡتَقِيمٖ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "عَلَىٰ",
+      "label": "Präposition",
+      "lemma": "عَلَى",
+      "key": "عَلَى|P|"
+     }
+    ],
+    [
+     {
+      "text": "صِرَٰطٖ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "صِراط",
+      "root": "صرط",
+      "key": "صِراط|N|صرط"
+     }
+    ],
+    [
+     {
+      "text": "مُّسۡتَقِيمٖ",
+      "label": "Partizip Aktiv, maskulin, Genitiv, unbestimmt, Stamm X",
+      "lemma": "مُسْتَقِيم",
+      "root": "قوم",
+      "key": "مُسْتَقِيم|N|قوم"
+     }
+    ]
+   ]
+  },
+  "37:84": {
+   "tokens": [
+    {
+     "t": "إِذۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "جَآءَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "رَبَّهُۥ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِقَلۡبٖ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "سَلِيمٍ",
+     "w": 5
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِذۡ",
+      "label": "Zeitangabe",
+      "lemma": "إِذ",
+      "key": "إِذ|N|"
+     }
+    ],
+    [
+     {
+      "text": "جَآءَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "جاءَ",
+      "root": "جيأ",
+      "key": "جاءَ|V|جيأ"
+     }
+    ],
+    [
+     {
+      "text": "رَبَّ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "رَبّ",
+      "root": "ربب",
+      "key": "رَبّ|N|ربب"
+     },
+     {
+      "text": "هُۥ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "قَلۡبٖ",
+      "label": "Nomen, feminin, Singular, Genitiv, unbestimmt",
+      "lemma": "قَلْب",
+      "root": "قلب",
+      "key": "قَلْب|N|قلب"
+     }
+    ],
+    [
+     {
+      "text": "سَلِيمٍ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "سَلِيم",
+      "root": "سلم",
+      "key": "سَلِيم|N|سلم"
+     }
+    ]
+   ]
+  },
+  "54:49": {
+   "tokens": [
+    {
+     "t": "إِنَّا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كُلَّ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "شَيۡءٍ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "خَلَقۡنَٰهُ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِقَدَرٖ",
+     "w": 5
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِنَّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "إِنّ",
+      "key": "إِنّ|P|"
+     },
+     {
+      "text": "ا",
+      "label": "Pronomen-Endung, 1. Person, Plural"
+     }
+    ],
+    [
+     {
+      "text": "كُلَّ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "كُلّ",
+      "root": "كلل",
+      "key": "كُلّ|N|كلل"
+     }
+    ],
+    [
+     {
+      "text": "شَيۡءٍ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "شَىْء",
+      "root": "شيأ",
+      "key": "شَىْء|N|شيأ"
+     }
+    ],
+    [
+     {
+      "text": "خَلَقۡ",
+      "label": "Verb, Vergangenheit, 1. Person, Plural",
+      "lemma": "خَلَقَ",
+      "root": "خلق",
+      "key": "خَلَقَ|V|خلق"
+     },
+     {
+      "text": "نَٰ",
+      "label": "Pronomen-Endung, 1. Person, Plural"
+     },
+     {
+      "text": "هُ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "قَدَرٖ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "قَدَر",
+      "root": "قدر",
+      "key": "قَدَر|N|قدر"
+     }
+    ]
+   ]
+  },
+  "69:22": {
+   "tokens": [
+    {
+     "t": "فِي",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "جَنَّةٍ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "عَالِيَةٖ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "فِي",
+      "label": "Präposition",
+      "lemma": "فِي",
+      "key": "فِي|P|"
+     }
+    ],
+    [
+     {
+      "text": "جَنَّةٍ",
+      "label": "Nomen, feminin, Genitiv, unbestimmt",
+      "lemma": "جَنَّة",
+      "root": "جنن",
+      "key": "جَنَّة|N|جنن"
+     }
+    ],
+    [
+     {
+      "text": "عَالِيَةٖ",
+      "label": "Adjektiv (Partizip Aktiv), feminin, Genitiv, unbestimmt",
+      "lemma": "عالِيَة",
+      "root": "علو",
+      "key": "عالِيَة|N|علو"
+     }
+    ]
+   ]
+  },
+  "73:2": {
+   "tokens": [
+    {
+     "t": "قُمِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلَّيۡلَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "إِلَّا",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "قَلِيلٗا",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قُمِ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular",
+      "lemma": "قامَ",
+      "root": "قوم",
+      "key": "قامَ|V|قوم"
+     }
+    ],
+    [
+     {
+      "text": "ٱلَّ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "يۡلَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "لَيْل",
+      "root": "ليل",
+      "key": "لَيْل|N|ليل"
+     }
+    ],
+    [
+     {
+      "text": "إِلَّا",
+      "label": "Ausnahme",
+      "lemma": "إِلّا",
+      "key": "إِلّا|P|"
+     }
+    ],
+    [
+     {
+      "text": "قَلِيلٗا",
+      "label": "Nomen, maskulin, Singular, Akkusativ, unbestimmt",
+      "lemma": "قَلِيل",
+      "root": "قلل",
+      "key": "قَلِيل|N|قلل"
+     }
+    ]
+   ]
+  },
+  "74:2": {
+   "tokens": [
+    {
+     "t": "قُمۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "فَأَنذِرۡ",
+     "w": 2
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قُمۡ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular",
+      "lemma": "قامَ",
+      "root": "قوم",
+      "key": "قامَ|V|قوم"
+     }
+    ],
+    [
+     {
+      "text": "فَ",
+      "label": "Bindewort",
+      "lemma": "ف",
+      "key": "ف|P|"
+     },
+     {
+      "text": "أَنذِرۡ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular, Stamm IV",
+      "lemma": "أَنذَرَ",
+      "root": "نذر",
+      "key": "أَنذَرَ|V|نذر"
+     }
+    ]
+   ]
+  },
+  "74:15": {
+   "tokens": [
+    {
+     "t": "ثُمَّ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يَطۡمَعُ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَنۡ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَزِيدَ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "ثُمَّ",
+      "label": "Bindewort",
+      "lemma": "ثُمّ",
+      "key": "ثُمّ|P|"
+     }
+    ],
+    [
+     {
+      "text": "يَطۡمَعُ",
+      "label": "Verb, Gegenwart, 3. Person, maskulin, Singular",
+      "lemma": "يَطْمَعُ",
+      "root": "طمع",
+      "key": "يَطْمَعُ|V|طمع"
+     }
+    ],
+    [
+     {
+      "text": "أَنۡ",
+      "label": "Nebensatz-Partikel",
+      "lemma": "أَن",
+      "key": "أَن|P|"
+     }
+    ],
+    [
+     {
+      "text": "أَزِيدَ",
+      "label": "Verb, Gegenwart, 1. Person, Singular, Konjunktiv",
+      "lemma": "زادَ",
+      "root": "زيد",
+      "key": "زادَ|V|زيد"
+     }
+    ]
+   ]
+  },
+  "77:6": {
+   "tokens": [
+    {
+     "t": "عُذۡرًا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَوۡ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نُذۡرًا",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "عُذۡرًا",
+      "label": "Nomen, maskulin, Akkusativ, unbestimmt",
+      "lemma": "عُذْر",
+      "root": "عذر",
+      "key": "عُذْر|N|عذر"
+     }
+    ],
+    [
+     {
+      "text": "أَوۡ",
+      "label": "Bindewort",
+      "lemma": "أَو",
+      "key": "أَو|P|"
+     }
+    ],
+    [
+     {
+      "text": "نُذۡرًا",
+      "label": "Nomen, maskulin, Akkusativ, unbestimmt",
+      "lemma": "نُذْر",
+      "root": "نذر",
+      "key": "نُذْر|N|نذر"
+     }
+    ]
+   ]
+  },
+  "78:2": {
+   "tokens": [
+    {
+     "t": "عَنِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلنَّبَإِ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡعَظِيمِ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "عَنِ",
+      "label": "Präposition",
+      "lemma": "عَن",
+      "key": "عَن|P|"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "نَّبَإِ",
+      "label": "Nomen, maskulin, Singular, Genitiv",
+      "lemma": "نَبَأ",
+      "root": "نبأ",
+      "key": "نَبَأ|N|نبأ"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "عَظِيمِ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv",
+      "lemma": "عَظِيم",
+      "root": "عظم",
+      "key": "عَظِيم|N|عظم"
+     }
+    ]
+   ]
+  },
+  "78:10": {
+   "tokens": [
+    {
+     "t": "وَجَعَلۡنَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلَّيۡلَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لِبَاسٗا",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "جَعَلۡ",
+      "label": "Verb, Vergangenheit, 1. Person, Plural",
+      "lemma": "جَعَلَ",
+      "root": "جعل",
+      "key": "جَعَلَ|V|جعل"
+     },
+     {
+      "text": "نَا",
+      "label": "Pronomen-Endung, 1. Person, Plural"
+     }
+    ],
+    [
+     {
+      "text": "ٱلَّ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "يۡلَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "لَيْل",
+      "root": "ليل",
+      "key": "لَيْل|N|ليل"
+     }
+    ],
+    [
+     {
+      "text": "لِبَاسٗا",
+      "label": "Nomen, maskulin, Akkusativ, unbestimmt",
+      "lemma": "لِباس",
+      "root": "لبس",
+      "key": "لِباس|N|لبس"
+     }
+    ]
+   ]
+  },
+  "78:17": {
+   "tokens": [
+    {
+     "t": "إِنَّ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يَوۡمَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡفَصۡلِ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كَانَ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مِيقَٰتٗا",
+     "w": 5
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِنَّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "إِنّ",
+      "key": "إِنّ|P|"
+     }
+    ],
+    [
+     {
+      "text": "يَوۡمَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "يَوْم",
+      "root": "يوم",
+      "key": "يَوْم|N|يوم"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "فَصۡلِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "فَصْل",
+      "root": "فصل",
+      "key": "فَصْل|N|فصل"
+     }
+    ],
+    [
+     {
+      "text": "كَانَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "كانَ",
+      "root": "كون",
+      "key": "كانَ|V|كون"
+     }
+    ],
+    [
+     {
+      "text": "مِيقَٰتٗا",
+      "label": "Nomen, maskulin, Akkusativ, unbestimmt",
+      "lemma": "مِيقات",
+      "root": "وقت",
+      "key": "مِيقات|N|وقت"
+     }
+    ]
+   ]
+  },
+  "81:14": {
+   "tokens": [
+    {
+     "t": "عَلِمَتۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نَفۡسٞ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مَّآ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَحۡضَرَتۡ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "عَلِمَتۡ",
+      "label": "Verb, Vergangenheit, 3. Person, feminin, Singular",
+      "lemma": "عَلِمَ",
+      "root": "علم",
+      "key": "عَلِمَ|V|علم"
+     }
+    ],
+    [
+     {
+      "text": "نَفۡسٞ",
+      "label": "Nomen, feminin, Singular, Nominativ, unbestimmt",
+      "lemma": "نَفْس",
+      "root": "نفس",
+      "key": "نَفْس|N|نفس"
+     }
+    ],
+    [
+     {
+      "text": "مَّآ",
+      "label": "Relativpronomen",
+      "lemma": "ما",
+      "key": "ما|N|"
+     }
+    ],
+    [
+     {
+      "text": "أَحۡضَرَتۡ",
+      "label": "Verb, Vergangenheit, 3. Person, feminin, Singular, Stamm IV",
+      "lemma": "أَحْضَرَتْ",
+      "root": "حضر",
+      "key": "أَحْضَرَتْ|V|حضر"
+     }
+    ]
+   ]
+  },
+  "84:1": {
+   "tokens": [
+    {
+     "t": "إِذَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلسَّمَآءُ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱنشَقَّتۡ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِذَا",
+      "label": "Zeitangabe",
+      "lemma": "إِذا",
+      "key": "إِذا|N|"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "سَّمَآءُ",
+      "label": "Nomen, feminin, Nominativ",
+      "lemma": "سَماء",
+      "root": "سمو",
+      "key": "سَماء|N|سمو"
+     }
+    ],
+    [
+     {
+      "text": "ٱنشَقَّتۡ",
+      "label": "Verb, Vergangenheit, 3. Person, feminin, Singular, Stamm VII",
+      "lemma": "انشَقَّ",
+      "root": "شقق",
+      "key": "انشَقَّ|V|شقق"
+     }
+    ]
+   ]
+  },
+  "84:22": {
+   "tokens": [
+    {
+     "t": "بَلِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلَّذِينَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كَفَرُواْ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يُكَذِّبُونَ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "بَلِ",
+      "label": "Richtigstellung",
+      "lemma": "بَل",
+      "key": "بَل|P|"
+     }
+    ],
+    [
+     {
+      "text": "ٱلَّذِينَ",
+      "label": "Relativpronomen, maskulin, Plural",
+      "lemma": "الَّذِي",
+      "key": "الَّذِي|N|"
+     }
+    ],
+    [
+     {
+      "text": "كَفَرُ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Plural",
+      "lemma": "كَفَرَ",
+      "root": "كفر",
+      "key": "كَفَرَ|V|كفر"
+     },
+     {
+      "text": "واْ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "يُكَذِّبُ",
+      "label": "Verb, Gegenwart, 3. Person, maskulin, Plural, Stamm II",
+      "lemma": "كَذَّبَ",
+      "root": "كذب",
+      "key": "كَذَّبَ|V|كذب"
+     },
+     {
+      "text": "ونَ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ]
+   ]
+  },
+  "84:24": {
+   "tokens": [
+    {
+     "t": "فَبَشِّرۡهُم",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِعَذَابٍ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَلِيمٍ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "فَ",
+      "label": "Ursache",
+      "lemma": "ف",
+      "key": "ف|P|"
+     },
+     {
+      "text": "بَشِّرۡ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular, Stamm II",
+      "lemma": "بُشِّرَ",
+      "root": "بشر",
+      "key": "بُشِّرَ|V|بشر"
+     },
+     {
+      "text": "هُم",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "عَذَابٍ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "عَذاب",
+      "root": "عذب",
+      "key": "عَذاب|N|عذب"
+     }
+    ],
+    [
+     {
+      "text": "أَلِيمٍ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv, unbestimmt",
+      "lemma": "أَلِيم",
+      "root": "ألم",
+      "key": "أَلِيم|N|ألم"
+     }
+    ]
+   ]
+  },
+  "86:14": {
+   "tokens": [
+    {
+     "t": "وَمَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "هُوَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِٱلۡهَزۡلِ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "مَا",
+      "label": "Verneinung",
+      "lemma": "ما",
+      "key": "ما|P|"
+     }
+    ],
+    [
+     {
+      "text": "هُوَ",
+      "label": "Pronomen, 3. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "هَزۡلِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "هَزْل",
+      "root": "هزل",
+      "key": "هَزْل|N|هزل"
+     }
+    ]
+   ]
+  },
+  "87:2": {
+   "tokens": [
+    {
+     "t": "ٱلَّذِي",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "خَلَقَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "فَسَوَّىٰ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "ٱلَّذِي",
+      "label": "Relativpronomen, maskulin, Singular",
+      "lemma": "الَّذِي",
+      "key": "الَّذِي|N|"
+     }
+    ],
+    [
+     {
+      "text": "خَلَقَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "خَلَقَ",
+      "root": "خلق",
+      "key": "خَلَقَ|V|خلق"
+     }
+    ],
+    [
+     {
+      "text": "فَ",
+      "label": "Bindewort",
+      "lemma": "ف",
+      "key": "ف|P|"
+     },
+     {
+      "text": "سَوَّىٰ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular, Stamm II",
+      "lemma": "سَوَّى",
+      "root": "سوي",
+      "key": "سَوَّى|V|سوي"
+     }
+    ]
+   ]
+  },
+  "87:9": {
+   "tokens": [
+    {
+     "t": "فَذَكِّرۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "إِن",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نَّفَعَتِ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلذِّكۡرَىٰ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "فَ",
+      "label": "Satzanschluss",
+      "lemma": "ف",
+      "key": "ف|P|"
+     },
+     {
+      "text": "ذَكِّرۡ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular, Stamm II",
+      "lemma": "ذُكِّرَ",
+      "root": "ذكر",
+      "key": "ذُكِّرَ|V|ذكر"
+     }
+    ],
+    [
+     {
+      "text": "إِن",
+      "label": "Bedingung",
+      "lemma": "إِن",
+      "key": "إِن|P|"
+     }
+    ],
+    [
+     {
+      "text": "نَّفَعَتِ",
+      "label": "Verb, Vergangenheit, 3. Person, feminin, Singular",
+      "lemma": "نَفَعَ",
+      "root": "نفع",
+      "key": "نَفَعَ|V|نفع"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "ذِّكۡرَىٰ",
+      "label": "Nomen, feminin, Nominativ",
+      "lemma": "ذِكْرَى",
+      "root": "ذكر",
+      "key": "ذِكْرَى|N|ذكر"
+     }
+    ]
+   ]
+  },
+  "87:14": {
+   "tokens": [
+    {
+     "t": "قَدۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَفۡلَحَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مَن",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "تَزَكَّىٰ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قَدۡ",
+      "label": "Bekräftigung",
+      "lemma": "قَد",
+      "key": "قَد|P|"
+     }
+    ],
+    [
+     {
+      "text": "أَفۡلَحَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular, Stamm IV",
+      "lemma": "أَفْلَحَ",
+      "root": "فلح",
+      "key": "أَفْلَحَ|V|فلح"
+     }
+    ],
+    [
+     {
+      "text": "مَن",
+      "label": "Relativpronomen",
+      "lemma": "مَن",
+      "key": "مَن|N|"
+     }
+    ],
+    [
+     {
+      "text": "تَزَكَّىٰ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular, Stamm V",
+      "lemma": "تَزَكَّى",
+      "root": "زكو",
+      "key": "تَزَكَّى|V|زكو"
+     }
+    ]
+   ]
+  },
+  "88:12": {
+   "tokens": [
+    {
+     "t": "فِيهَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "عَيۡنٞ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "جَارِيَةٞ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "فِي",
+      "label": "Präposition",
+      "lemma": "فِي",
+      "key": "فِي|P|"
+     },
+     {
+      "text": "هَا",
+      "label": "Pronomen-Endung, 3. Person, feminin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "عَيۡنٞ",
+      "label": "Nomen, feminin, Nominativ, unbestimmt",
+      "lemma": "عَيْن",
+      "root": "عين",
+      "key": "عَيْن|N|عين"
+     }
+    ],
+    [
+     {
+      "text": "جَارِيَةٞ",
+      "label": "Adjektiv (Partizip Aktiv), feminin, Nominativ, unbestimmt",
+      "lemma": "جارِيَة",
+      "root": "جري",
+      "key": "جارِيَة|N|جري"
+     }
+    ]
+   ]
+  },
+  "90:8": {
+   "tokens": [
+    {
+     "t": "أَلَمۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نَجۡعَل",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لَّهُۥ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "عَيۡنَيۡنِ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "أَ",
+      "label": "Fragewort",
+      "lemma": "أ",
+      "key": "أ|N|"
+     },
+     {
+      "text": "لَمۡ",
+      "label": "Verneinung",
+      "lemma": "لَم",
+      "key": "لَم|P|"
+     }
+    ],
+    [
+     {
+      "text": "نَجۡعَل",
+      "label": "Verb, Gegenwart, 1. Person, Plural, Jussiv",
+      "lemma": "جَعَلَ",
+      "root": "جعل",
+      "key": "جَعَلَ|V|جعل"
+     }
+    ],
+    [
+     {
+      "text": "لَّ",
+      "label": "Präposition",
+      "lemma": "ل",
+      "key": "لِ|P|"
+     },
+     {
+      "text": "هُۥ",
+      "label": "Pronomen, 3. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "عَيۡنَيۡنِ",
+      "label": "Nomen, feminin, Dual, Akkusativ",
+      "lemma": "عَيْن",
+      "root": "عين",
+      "key": "عَيْن|N|عين"
+     }
+    ]
+   ]
+  },
+  "91:9": {
+   "tokens": [
+    {
+     "t": "قَدۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَفۡلَحَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مَن",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "زَكَّىٰهَا",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قَدۡ",
+      "label": "Bekräftigung",
+      "lemma": "قَد",
+      "key": "قَد|P|"
+     }
+    ],
+    [
+     {
+      "text": "أَفۡلَحَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular, Stamm IV",
+      "lemma": "أَفْلَحَ",
+      "root": "فلح",
+      "key": "أَفْلَحَ|V|فلح"
+     }
+    ],
+    [
+     {
+      "text": "مَن",
+      "label": "Relativpronomen",
+      "lemma": "مَن",
+      "key": "مَن|N|"
+     }
+    ],
+    [
+     {
+      "text": "زَكَّىٰ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular, Stamm II",
+      "lemma": "زَكَّى",
+      "root": "زكو",
+      "key": "زَكَّى|V|زكو"
+     },
+     {
+      "text": "هَا",
+      "label": "Pronomen-Endung, 3. Person, feminin, Singular"
+     }
+    ]
+   ]
+  },
+  "94:8": {
+   "tokens": [
+    {
+     "t": "وَإِلَىٰ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "رَبِّكَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "فَٱرۡغَب",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "إِلَىٰ",
+      "label": "Präposition",
+      "lemma": "إِلَى",
+      "key": "إِلَى|P|"
+     }
+    ],
+    [
+     {
+      "text": "رَبِّ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "رَبّ",
+      "root": "ربب",
+      "key": "رَبّ|N|ربب"
+     },
+     {
+      "text": "كَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "فَ",
+      "label": "Bindewort",
+      "lemma": "ف",
+      "key": "ف|P|"
+     },
+     {
+      "text": "ٱرۡغَب",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular",
+      "lemma": "يَرْغَبُ",
+      "root": "رغب",
+      "key": "يَرْغَبُ|V|رغب"
+     }
+    ]
+   ]
+  },
+  "95:2": {
+   "tokens": [
+    {
+     "t": "وَطُورِ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "سِينِينَ",
+     "w": 2
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "طُورِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "طُور",
+      "root": "طور",
+      "key": "طُور|N|طور"
+     }
+    ],
+    [
+     {
+      "text": "سِينِينَ",
+      "label": "Eigenname, Genitiv",
+      "lemma": "سِينِين",
+      "key": "سِينِين|N|"
+     }
+    ]
+   ]
+  },
+  "95:3": {
+   "tokens": [
+    {
+     "t": "وَهَٰذَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡبَلَدِ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡأَمِينِ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "هَٰ",
+      "label": "Hinweis-Partikel",
+      "lemma": "ه"
+     },
+     {
+      "text": "ذَا",
+      "label": "Zeigewort, maskulin, Singular",
+      "lemma": "ذا",
+      "key": "ذا|N|"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "بَلَدِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "بَلَد",
+      "root": "بلد",
+      "key": "بَلَد|N|بلد"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "أَمِينِ",
+      "label": "Adjektiv, maskulin, Singular, Genitiv",
+      "lemma": "أَمِين",
+      "root": "أمن",
+      "key": "أَمِين|N|أمن"
+     }
+    ]
+   ]
+  },
+  "97:1": {
+   "tokens": [
+    {
+     "t": "إِنَّآ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَنزَلۡنَٰهُ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "فِي",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لَيۡلَةِ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡقَدۡرِ",
+     "w": 5
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِنَّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "إِنّ",
+      "key": "إِنّ|P|"
+     },
+     {
+      "text": "آ",
+      "label": "Pronomen-Endung, 1. Person, Plural"
+     }
+    ],
+    [
+     {
+      "text": "أَنزَلۡ",
+      "label": "Verb, Vergangenheit, 1. Person, Plural, Stamm IV",
+      "lemma": "أَنزَلَ",
+      "root": "نزل",
+      "key": "أَنزَلَ|V|نزل"
+     },
+     {
+      "text": "نَٰ",
+      "label": "Pronomen-Endung, 1. Person, Plural"
+     },
+     {
+      "text": "هُ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "فِي",
+      "label": "Präposition",
+      "lemma": "فِي",
+      "key": "فِي|P|"
+     }
+    ],
+    [
+     {
+      "text": "لَيۡلَةِ",
+      "label": "Nomen, feminin, Genitiv",
+      "lemma": "لَيْلَة",
+      "root": "ليل",
+      "key": "لَيْلَة|N|ليل"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "قَدۡرِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "قَدْر",
+      "root": "قدر",
+      "key": "قَدْر|N|قدر"
+     }
+    ]
+   ]
+  },
+  "98:3": {
+   "tokens": [
+    {
+     "t": "فِيهَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كُتُبٞ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "قَيِّمَةٞ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "فِي",
+      "label": "Präposition",
+      "lemma": "فِي",
+      "key": "فِي|P|"
+     },
+     {
+      "text": "هَا",
+      "label": "Pronomen-Endung, 3. Person, feminin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "كُتُبٞ",
+      "label": "Nomen, maskulin, Plural, Nominativ, unbestimmt",
+      "lemma": "كِتاب",
+      "root": "كتب",
+      "key": "كِتاب|N|كتب"
+     }
+    ],
+    [
+     {
+      "text": "قَيِّمَةٞ",
+      "label": "Adjektiv, feminin, Nominativ, unbestimmt",
+      "lemma": "قَيِّمَة",
+      "root": "قوم",
+      "key": "قَيِّمَة|N|قوم"
+     }
+    ]
+   ]
+  },
+  "99:1": {
+   "tokens": [
+    {
+     "t": "إِذَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "زُلۡزِلَتِ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡأَرۡضُ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "زِلۡزَالَهَا",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِذَا",
+      "label": "Zeitangabe",
+      "lemma": "إِذا",
+      "key": "إِذا|N|"
+     }
+    ],
+    [
+     {
+      "text": "زُلۡزِلَتِ",
+      "label": "Verb, Vergangenheit, Passiv, 3. Person, feminin, Singular",
+      "lemma": "زُلْزِلُ",
+      "root": "زلزل",
+      "key": "زُلْزِلُ|V|زلزل"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "أَرۡضُ",
+      "label": "Nomen, feminin, Nominativ",
+      "lemma": "أَرْض",
+      "root": "أرض",
+      "key": "أَرْض|N|أرض"
+     }
+    ],
+    [
+     {
+      "text": "زِلۡزَالَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "زِلْزال",
+      "root": "زلزل",
+      "key": "زِلْزال|N|زلزل"
+     },
+     {
+      "text": "هَا",
+      "label": "Pronomen-Endung, 3. Person, feminin, Singular"
+     }
+    ]
+   ]
+  },
+  "99:5": {
+   "tokens": [
+    {
+     "t": "بِأَنَّ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "رَبَّكَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَوۡحَىٰ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لَهَا",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "أَنَّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "أَنّ",
+      "key": "أَنّ|P|"
+     }
+    ],
+    [
+     {
+      "text": "رَبَّ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "رَبّ",
+      "root": "ربب",
+      "key": "رَبّ|N|ربب"
+     },
+     {
+      "text": "كَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "أَوۡحَىٰ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular, Stamm IV",
+      "lemma": "أَوْحَى",
+      "root": "وحي",
+      "key": "أَوْحَى|V|وحي"
+     }
+    ],
+    [
+     {
+      "text": "لَ",
+      "label": "Präposition",
+      "lemma": "ل",
+      "key": "لِ|P|"
+     },
+     {
+      "text": "هَا",
+      "label": "Pronomen, 3. Person, feminin, Singular"
+     }
+    ]
+   ]
+  },
+  "102:3": {
+   "tokens": [
+    {
+     "t": "كَلَّا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "سَوۡفَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "تَعۡلَمُونَ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "كَلَّا",
+      "label": "Zurückweisung",
+      "lemma": "كَلّا",
+      "key": "كَلّا|P|"
+     }
+    ],
+    [
+     {
+      "text": "سَوۡفَ",
+      "label": "Zukunft",
+      "lemma": "سَوْف",
+      "key": "سَوْف|P|"
+     }
+    ],
+    [
+     {
+      "text": "تَعۡلَمُ",
+      "label": "Verb, Gegenwart, 2. Person, maskulin, Plural",
+      "lemma": "عَلِمَ",
+      "root": "علم",
+      "key": "عَلِمَ|V|علم"
+     },
+     {
+      "text": "ونَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Plural"
+     }
+    ]
+   ]
+  },
+  "102:4": {
+   "tokens": [
+    {
+     "t": "ثُمَّ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كَلَّا",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "سَوۡفَ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "تَعۡلَمُونَ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "ثُمَّ",
+      "label": "Bindewort",
+      "lemma": "ثُمّ",
+      "key": "ثُمّ|P|"
+     }
+    ],
+    [
+     {
+      "text": "كَلَّا",
+      "label": "Zurückweisung",
+      "lemma": "كَلّا",
+      "key": "كَلّا|P|"
+     }
+    ],
+    [
+     {
+      "text": "سَوۡفَ",
+      "label": "Zukunft",
+      "lemma": "سَوْف",
+      "key": "سَوْف|P|"
+     }
+    ],
+    [
+     {
+      "text": "تَعۡلَمُ",
+      "label": "Verb, Gegenwart, 2. Person, maskulin, Plural",
+      "lemma": "عَلِمَ",
+      "root": "علم",
+      "key": "عَلِمَ|V|علم"
+     },
+     {
+      "text": "ونَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Plural"
+     }
+    ]
+   ]
+  },
+  "103:2": {
+   "tokens": [
+    {
+     "t": "إِنَّ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡإِنسَٰنَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لَفِي",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "خُسۡرٍ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِنَّ",
+      "label": "Partikel mit Akkusativ",
+      "lemma": "إِنّ",
+      "key": "إِنّ|P|"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "إِنسَٰنَ",
+      "label": "Nomen, maskulin, Akkusativ",
+      "lemma": "إِنسان",
+      "root": "أنس",
+      "key": "إِنسان|N|أنس"
+     }
+    ],
+    [
+     {
+      "text": "لَ",
+      "label": "Verstärkung",
+      "lemma": "ل",
+      "key": "لَ|P|"
+     },
+     {
+      "text": "فِي",
+      "label": "Präposition",
+      "lemma": "فِي",
+      "key": "فِي|P|"
+     }
+    ],
+    [
+     {
+      "text": "خُسۡرٍ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "خُسْر",
+      "root": "خسر",
+      "key": "خُسْر|N|خسر"
+     }
+    ]
+   ]
+  },
+  "103:3": {
+   "tokens": [
+    {
+     "t": "إِلَّا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلَّذِينَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ءَامَنُواْ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَعَمِلُواْ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلصَّـٰلِحَٰتِ",
+     "w": 5
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَتَوَاصَوۡاْ",
+     "w": 6
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِٱلۡحَقِّ",
+     "w": 7
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَتَوَاصَوۡاْ",
+     "w": 8
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِٱلصَّبۡرِ",
+     "w": 9
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِلَّا",
+      "label": "Ausnahme",
+      "lemma": "إِلّا",
+      "key": "إِلّا|P|"
+     }
+    ],
+    [
+     {
+      "text": "ٱلَّذِينَ",
+      "label": "Relativpronomen, maskulin, Plural",
+      "lemma": "الَّذِي",
+      "key": "الَّذِي|N|"
+     }
+    ],
+    [
+     {
+      "text": "ءَامَنُ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Plural, Stamm IV",
+      "lemma": "آمَنَ",
+      "root": "أمن",
+      "key": "آمَنَ|V|أمن"
+     },
+     {
+      "text": "واْ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "عَمِلُ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Plural",
+      "lemma": "عَمِلَ",
+      "root": "عمل",
+      "key": "عَمِلَ|V|عمل"
+     },
+     {
+      "text": "واْ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "صَّـٰلِحَٰتِ",
+      "label": "Partizip Aktiv, feminin, Plural, Akkusativ",
+      "lemma": "صالِحَة",
+      "root": "صلح",
+      "key": "صالِحَة|N|صلح"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "تَوَاصَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Plural, Stamm VI",
+      "lemma": "تَواصَ",
+      "root": "وصي",
+      "key": "تَواصَ|V|وصي"
+     },
+     {
+      "text": "وۡاْ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "حَقِّ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "حَقّ",
+      "root": "حقق",
+      "key": "حَقّ|N|حقق"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "تَوَاصَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Plural, Stamm VI",
+      "lemma": "تَواصَ",
+      "root": "وصي",
+      "key": "تَواصَ|V|وصي"
+     },
+     {
+      "text": "وۡاْ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "صَّبۡرِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "صَبْر",
+      "root": "صبر",
+      "key": "صَبْر|N|صبر"
+     }
+    ]
+   ]
+  },
+  "104:1": {
+   "tokens": [
+    {
+     "t": "وَيۡلٞ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لِّكُلِّ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "هُمَزَةٖ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "لُّمَزَةٍ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَيۡلٞ",
+      "label": "Nomen, maskulin, Nominativ, unbestimmt",
+      "lemma": "وَيْل",
+      "key": "وَيْل|N|"
+     }
+    ],
+    [
+     {
+      "text": "لِّ",
+      "label": "Präposition",
+      "lemma": "ل",
+      "key": "لِ|P|"
+     },
+     {
+      "text": "كُلِّ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "كُلّ",
+      "root": "كلل",
+      "key": "كُلّ|N|كلل"
+     }
+    ],
+    [
+     {
+      "text": "هُمَزَةٖ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "هُمَزَة",
+      "root": "همز",
+      "key": "هُمَزَة|N|همز"
+     }
+    ],
+    [
+     {
+      "text": "لُّمَزَةٍ",
+      "label": "Nomen, feminin, Genitiv, unbestimmt",
+      "lemma": "لُمَزَة",
+      "root": "لمز",
+      "key": "لُمَزَة|N|لمز"
+     }
+    ]
+   ]
+  },
+  "105:5": {
+   "tokens": [
+    {
+     "t": "فَجَعَلَهُمۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "كَعَصۡفٖ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مَّأۡكُولِۭ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "فَ",
+      "label": "Bindewort",
+      "lemma": "ف",
+      "key": "ف|P|"
+     },
+     {
+      "text": "جَعَلَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "جَعَلَ",
+      "root": "جعل",
+      "key": "جَعَلَ|V|جعل"
+     },
+     {
+      "text": "هُمۡ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "كَ",
+      "label": "Präposition",
+      "lemma": "ك",
+      "key": "ك|P|"
+     },
+     {
+      "text": "عَصۡفٖ",
+      "label": "Nomen, maskulin, Genitiv, unbestimmt",
+      "lemma": "عَصْف",
+      "root": "عصف",
+      "key": "عَصْف|N|عصف"
+     }
+    ],
+    [
+     {
+      "text": "مَّأۡكُولِۭ",
+      "label": "Adjektiv (Partizip Passiv), maskulin, Genitiv, unbestimmt",
+      "lemma": "مَأْكُول",
+      "root": "أكل",
+      "key": "مَأْكُول|N|أكل"
+     }
+    ]
+   ]
+  },
+  "107:1": {
+   "tokens": [
+    {
+     "t": "أَرَءَيۡتَ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلَّذِي",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يُكَذِّبُ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "بِٱلدِّينِ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "أَ",
+      "label": "Fragewort",
+      "lemma": "أ",
+      "key": "أ|N|"
+     },
+     {
+      "text": "رَءَيۡ",
+      "label": "Verb, Vergangenheit, 2. Person, maskulin, Singular",
+      "lemma": "رَأَى",
+      "root": "رأي",
+      "key": "رَأَى|V|رأي"
+     },
+     {
+      "text": "تَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "ٱلَّذِي",
+      "label": "Relativpronomen, maskulin, Singular",
+      "lemma": "الَّذِي",
+      "key": "الَّذِي|N|"
+     }
+    ],
+    [
+     {
+      "text": "يُكَذِّبُ",
+      "label": "Verb, Gegenwart, 3. Person, maskulin, Singular, Stamm II",
+      "lemma": "كَذَّبَ",
+      "root": "كذب",
+      "key": "كَذَّبَ|V|كذب"
+     }
+    ],
+    [
+     {
+      "text": "بِ",
+      "label": "Präposition",
+      "lemma": "ب",
+      "key": "ب|P|"
+     },
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "دِّينِ",
+      "label": "Nomen, maskulin, Genitiv",
+      "lemma": "دِين",
+      "root": "دين",
+      "key": "دِين|N|دين"
+     }
+    ]
+   ]
+  },
+  "109:1": {
+   "tokens": [
+    {
+     "t": "قُلۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يَـٰٓأَيُّهَا",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلۡكَٰفِرُونَ",
+     "w": 3
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قُلۡ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular",
+      "lemma": "قالَ",
+      "root": "قول",
+      "key": "قالَ|V|قول"
+     }
+    ],
+    [
+     {
+      "text": "يَـٰٓ",
+      "label": "Anrede",
+      "lemma": "ي",
+      "key": "ي|P|"
+     },
+     {
+      "text": "أَيُّ",
+      "label": "Nomen, Akkusativ",
+      "lemma": "أَيّ",
+      "root": "أيي",
+      "key": "أَيّ|N|أيي"
+     },
+     {
+      "text": "هَا",
+      "label": "Hinweis-Partikel",
+      "lemma": "ه"
+     }
+    ],
+    [
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "كَٰفِرُونَ",
+      "label": "Partizip Aktiv, maskulin, Plural, Nominativ",
+      "lemma": "كافِر",
+      "root": "كفر",
+      "key": "كافِر|N|كفر"
+     }
+    ]
+   ]
+  },
+  "109:2": {
+   "tokens": [
+    {
+     "t": "لَآ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَعۡبُدُ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مَا",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "تَعۡبُدُونَ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "لَآ",
+      "label": "Verneinung",
+      "lemma": "لا",
+      "key": "لا|P|"
+     }
+    ],
+    [
+     {
+      "text": "أَعۡبُدُ",
+      "label": "Verb, Gegenwart, 1. Person, Singular",
+      "lemma": "عَبَدَ",
+      "root": "عبد",
+      "key": "عَبَدَ|V|عبد"
+     }
+    ],
+    [
+     {
+      "text": "مَا",
+      "label": "Relativpronomen",
+      "lemma": "ما",
+      "key": "ما|N|"
+     }
+    ],
+    [
+     {
+      "text": "تَعۡبُدُ",
+      "label": "Verb, Gegenwart, 2. Person, maskulin, Plural",
+      "lemma": "عَبَدَ",
+      "root": "عبد",
+      "key": "عَبَدَ|V|عبد"
+     },
+     {
+      "text": "ونَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Plural"
+     }
+    ]
+   ]
+  },
+  "110:1": {
+   "tokens": [
+    {
+     "t": "إِذَا",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "جَآءَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "نَصۡرُ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱللَّهِ",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَٱلۡفَتۡحُ",
+     "w": 5
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "إِذَا",
+      "label": "Zeitangabe",
+      "lemma": "إِذا",
+      "key": "إِذا|N|"
+     }
+    ],
+    [
+     {
+      "text": "جَآءَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "جاءَ",
+      "root": "جيأ",
+      "key": "جاءَ|V|جيأ"
+     }
+    ],
+    [
+     {
+      "text": "نَصۡرُ",
+      "label": "Nomen, maskulin, Nominativ",
+      "lemma": "نَصْر",
+      "root": "نصر",
+      "key": "نَصْر|N|نصر"
+     }
+    ],
+    [
+     {
+      "text": "ٱللَّهِ",
+      "label": "Eigenname, Genitiv",
+      "lemma": "اللَّه",
+      "root": "أله",
+      "key": "اللَّه|N|أله"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "ٱلۡ",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "فَتۡحُ",
+      "label": "Nomen, maskulin, Nominativ",
+      "lemma": "فَتْح",
+      "root": "فتح",
+      "key": "فَتْح|N|فتح"
+     }
+    ]
+   ]
+  },
+  "110:2": {
+   "tokens": [
+    {
+     "t": "وَرَأَيۡتَ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱلنَّاسَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يَدۡخُلُونَ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "فِي",
+     "w": 4
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "دِينِ",
+     "w": 5
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱللَّهِ",
+     "w": 6
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَفۡوَاجٗا",
+     "w": 7
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "رَأَيۡ",
+      "label": "Verb, Vergangenheit, 2. Person, maskulin, Singular",
+      "lemma": "رَأَى",
+      "root": "رأي",
+      "key": "رَأَى|V|رأي"
+     },
+     {
+      "text": "تَ",
+      "label": "Pronomen-Endung, 2. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "ٱل",
+      "label": "Artikel",
+      "lemma": "ال",
+      "key": "ال|P|"
+     },
+     {
+      "text": "نَّاسَ",
+      "label": "Nomen, maskulin, Plural, Akkusativ",
+      "lemma": "ناس",
+      "root": "أنس",
+      "key": "ناس|N|أنس"
+     }
+    ],
+    [
+     {
+      "text": "يَدۡخُلُ",
+      "label": "Verb, Gegenwart, 3. Person, maskulin, Plural",
+      "lemma": "دَخَلَ",
+      "root": "دخل",
+      "key": "دَخَلَ|V|دخل"
+     },
+     {
+      "text": "ونَ",
+      "label": "Pronomen-Endung, 3. Person, maskulin, Plural"
+     }
+    ],
+    [
+     {
+      "text": "فِي",
+      "label": "Präposition",
+      "lemma": "فِي",
+      "key": "فِي|P|"
+     }
+    ],
+    [
+     {
+      "text": "دِينِ",
+      "label": "Nomen, Genitiv",
+      "lemma": "دِين",
+      "root": "دين",
+      "key": "دِين|N|دين"
+     }
+    ],
+    [
+     {
+      "text": "ٱللَّهِ",
+      "label": "Eigenname, Genitiv",
+      "lemma": "اللَّه",
+      "root": "أله",
+      "key": "اللَّه|N|أله"
+     }
+    ],
+    [
+     {
+      "text": "أَفۡوَاجٗا",
+      "label": "Nomen, Akkusativ, unbestimmt",
+      "lemma": "فَوْج",
+      "root": "فوج",
+      "key": "فَوْج|N|فوج"
+     }
+    ]
+   ]
+  },
+  "112:1": {
+   "tokens": [
+    {
+     "t": "قُلۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "هُوَ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "ٱللَّهُ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "أَحَدٌ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "قُلۡ",
+      "label": "Verb, Befehlsform, 2. Person, maskulin, Singular",
+      "lemma": "قالَ",
+      "root": "قول",
+      "key": "قالَ|V|قول"
+     }
+    ],
+    [
+     {
+      "text": "هُوَ",
+      "label": "Pronomen, 3. Person, maskulin, Singular"
+     }
+    ],
+    [
+     {
+      "text": "ٱللَّهُ",
+      "label": "Eigenname, Nominativ",
+      "lemma": "اللَّه",
+      "root": "أله",
+      "key": "اللَّه|N|أله"
+     }
+    ],
+    [
+     {
+      "text": "أَحَدٌ",
+      "label": "Nomen, maskulin, Nominativ, unbestimmt",
+      "lemma": "أَحَد",
+      "root": "أحد",
+      "key": "أَحَد|N|أحد"
+     }
+    ]
+   ]
+  },
+  "112:3": {
+   "tokens": [
+    {
+     "t": "لَمۡ",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يَلِدۡ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "وَلَمۡ",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "يُولَدۡ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "لَمۡ",
+      "label": "Verneinung",
+      "lemma": "لَم",
+      "key": "لَم|P|"
+     }
+    ],
+    [
+     {
+      "text": "يَلِدۡ",
+      "label": "Verb, Gegenwart, 3. Person, maskulin, Singular, Jussiv",
+      "lemma": "وَلَدَ",
+      "root": "ولد",
+      "key": "وَلَدَ|V|ولد"
+     }
+    ],
+    [
+     {
+      "text": "وَ",
+      "label": "Bindewort",
+      "lemma": "و",
+      "key": "و|P|"
+     },
+     {
+      "text": "لَمۡ",
+      "label": "Verneinung",
+      "lemma": "لَم",
+      "key": "لَم|P|"
+     }
+    ],
+    [
+     {
+      "text": "يُولَدۡ",
+      "label": "Verb, Gegenwart, Passiv, 3. Person, maskulin, Singular, Jussiv",
+      "lemma": "وَلَدَ",
+      "root": "ولد",
+      "key": "وَلَدَ|V|ولد"
+     }
+    ]
+   ]
+  },
+  "113:2": {
+   "tokens": [
+    {
+     "t": "مِن",
+     "w": 1
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "شَرِّ",
+     "w": 2
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "مَا",
+     "w": 3
+    },
+    {
+     "t": " "
+    },
+    {
+     "t": "خَلَقَ",
+     "w": 4
+    }
+   ],
+   "words": [
+    [
+     {
+      "text": "مِن",
+      "label": "Präposition",
+      "lemma": "مِن",
+      "key": "مِن|P|"
+     }
+    ],
+    [
+     {
+      "text": "شَرِّ",
+      "label": "Nomen, maskulin, Singular, Genitiv",
+      "lemma": "شَرّ",
+      "root": "شرر",
+      "key": "شَرّ|N|شرر"
+     }
+    ],
+    [
+     {
+      "text": "مَا",
+      "label": "Relativpronomen",
+      "lemma": "ما",
+      "key": "ما|N|"
+     }
+    ],
+    [
+     {
+      "text": "خَلَقَ",
+      "label": "Verb, Vergangenheit, 3. Person, maskulin, Singular",
+      "lemma": "خَلَقَ",
+      "root": "خلق",
+      "key": "خَلَقَ|V|خلق"
+     }
+    ]
+   ]
+  }
+ },
+ "surahs": {
+  "1": {
+   "ar": "الفاتحة",
+   "name": "Al-Fatihah"
+  },
+  "26": {
+   "ar": "الشعراء",
+   "name": "Ash-Shu'ara"
+  },
+  "36": {
+   "ar": "يس",
+   "name": "Ya-Sin"
+  },
+  "37": {
+   "ar": "الصافات",
+   "name": "As-Saffat"
+  },
+  "54": {
+   "ar": "القمر",
+   "name": "Al-Qamar"
+  },
+  "69": {
+   "ar": "الحاقة",
+   "name": "Al-Haqqah"
+  },
+  "73": {
+   "ar": "المزمل",
+   "name": "Al-Muzzammil"
+  },
+  "74": {
+   "ar": "المدثر",
+   "name": "Al-Muddaththir"
+  },
+  "77": {
+   "ar": "المرسلات",
+   "name": "Al-Mursalat"
+  },
+  "78": {
+   "ar": "النبإ",
+   "name": "An-Naba"
+  },
+  "81": {
+   "ar": "التكوير",
+   "name": "At-Takwir"
+  },
+  "84": {
+   "ar": "الإنشقاق",
+   "name": "Al-Inshiqaq"
+  },
+  "86": {
+   "ar": "الطارق",
+   "name": "At-Tariq"
+  },
+  "87": {
+   "ar": "الأعلى",
+   "name": "Al-A'la"
+  },
+  "88": {
+   "ar": "الغاشية",
+   "name": "Al-Ghashiyah"
+  },
+  "90": {
+   "ar": "البلد",
+   "name": "Al-Balad"
+  },
+  "91": {
+   "ar": "الشمس",
+   "name": "Ash-Shams"
+  },
+  "94": {
+   "ar": "الشرح",
+   "name": "Ash-Sharh"
+  },
+  "95": {
+   "ar": "التين",
+   "name": "At-Tin"
+  },
+  "97": {
+   "ar": "القدر",
+   "name": "Al-Qadr"
+  },
+  "98": {
+   "ar": "البينة",
+   "name": "Al-Bayyinah"
+  },
+  "99": {
+   "ar": "الزلزلة",
+   "name": "Az-Zalzalah"
+  },
+  "102": {
+   "ar": "التكاثر",
+   "name": "At-Takathur"
+  },
+  "103": {
+   "ar": "العصر",
+   "name": "Al-'Asr"
+  },
+  "104": {
+   "ar": "الهمزة",
+   "name": "Al-Humazah"
+  },
+  "105": {
+   "ar": "الفيل",
+   "name": "Al-Fil"
+  },
+  "107": {
+   "ar": "الماعون",
+   "name": "Al-Ma'un"
+  },
+  "109": {
+   "ar": "الكافرون",
+   "name": "Al-Kafirun"
+  },
+  "110": {
+   "ar": "النصر",
+   "name": "An-Nasr"
+  },
+  "112": {
+   "ar": "الإخلاص",
+   "name": "Al-Ikhlas"
+  },
+  "113": {
+   "ar": "الفلق",
+   "name": "Al-Falaq"
+  }
+ },
+ "words": {
+  "و|P|": {
+   "rank": 1,
+   "count": 9594
+  },
+  "ال|P|": {
+   "rank": 2,
+   "count": 8377
+  },
+  "مِن|P|": {
+   "rank": 3,
+   "count": 3226
+  },
+  "ف|P|": {
+   "rank": 4,
+   "count": 3001
+  },
+  "لِ|P|": {
+   "rank": 5,
+   "count": 2848
+  },
+  "اللَّه|N|أله": {
+   "rank": 6,
+   "count": 2699
+  },
+  "ب|P|": {
+   "rank": 7,
+   "count": 2544
+  },
+  "لا|P|": {
+   "rank": 8,
+   "count": 1742
+  },
+  "فِي|P|": {
+   "rank": 9,
+   "count": 1701
+  },
+  "إِنّ|P|": {
+   "rank": 10,
+   "count": 1682
+  },
+  "قالَ|V|قول": {
+   "rank": 11,
+   "count": 1618
+  },
+  "ما|N|": {
+   "rank": 12,
+   "count": 1592
+  },
+  "الَّذِي|N|": {
+   "rank": 13,
+   "count": 1468
+  },
+  "عَلَى|P|": {
+   "rank": 14,
+   "count": 1444
+  },
+  "كانَ|V|كون": {
+   "rank": 15,
+   "count": 1358
+  },
+  "ذا|N|": {
+   "rank": 16,
+   "count": 1058
+  },
+  "لَ|P|": {
+   "rank": 17,
+   "count": 1001
+  },
+  "رَبّ|N|ربب": {
+   "rank": 18,
+   "count": 975
+  },
+  "ما|P|": {
+   "rank": 19,
+   "count": 973
+  },
+  "مَن|N|": {
+   "rank": 20,
+   "count": 871
+  },
+  "إِلَى|P|": {
+   "rank": 21,
+   "count": 742
+  },
+  "إِن|P|": {
+   "rank": 22,
+   "count": 703
+  },
+  "إِلّا|P|": {
+   "rank": 23,
+   "count": 659
+  },
+  "أَن|P|": {
+   "rank": 24,
+   "count": 616
+  },
+  "آمَنَ|V|أمن": {
+   "rank": 25,
+   "count": 537
+  },
+  "أ|N|": {
+   "rank": 26,
+   "count": 507
+  },
+  "يَوْم|N|يوم": {
+   "rank": 27,
+   "count": 475
+  },
+  "عَن|P|": {
+   "rank": 28,
+   "count": 465
+  },
+  "أَرْض|N|أرض": {
+   "rank": 29,
+   "count": 461
+  },
+  "قَد|P|": {
+   "rank": 30,
+   "count": 406
+  },
+  "إِذا|N|": {
+   "rank": 31,
+   "count": 383
+  },
+  "قَوْم|N|قوم": {
+   "rank": 32,
+   "count": 383
+  },
+  "آيَة|N|أيي": {
+   "rank": 33,
+   "count": 382
+  },
+  "عَلِمَ|V|علم": {
+   "rank": 34,
+   "count": 382
+  },
+  "أَنّ|P|": {
+   "rank": 35,
+   "count": 362
+  },
+  "ي|P|": {
+   "rank": 36,
+   "count": 361
+  },
+  "كُلّ|N|كلل": {
+   "rank": 37,
+   "count": 359
+  },
+  "لَم|P|": {
+   "rank": 38,
+   "count": 348
+  },
+  "جَعَلَ|V|جعل": {
+   "rank": 39,
+   "count": 340
+  },
+  "ثُمّ|P|": {
+   "rank": 40,
+   "count": 338
+  },
+  "رَسُول|N|رسل": {
+   "rank": 41,
+   "count": 332
+  },
+  "عَذاب|N|عذب": {
+   "rank": 42,
+   "count": 322
+  },
+  "سَماء|N|سمو": {
+   "rank": 43,
+   "count": 310
+  },
+  "إِذ|N|": {
+   "rank": 44,
+   "count": 309
+  },
+  "نَفْس|N|نفس": {
+   "rank": 45,
+   "count": 295
+  },
+  "كَفَرَ|V|كفر": {
+   "rank": 46,
+   "count": 289
+  },
+  "ك|P|": {
+   "rank": 47,
+   "count": 287
+  },
+  "شَىْء|N|شيأ": {
+   "rank": 48,
+   "count": 283
+  },
+  "أَو|P|": {
+   "rank": 49,
+   "count": 280
+  },
+  "جاءَ|V|جيأ": {
+   "rank": 50,
+   "count": 278
+  },
+  "عَمِلَ|V|عمل": {
+   "rank": 51,
+   "count": 276
+  },
+  "آتَى|V|أتي": {
+   "rank": 52,
+   "count": 271
+  },
+  "رَأَى|V|رأي": {
+   "rank": 53,
+   "count": 271
+  },
+  "بَيْن|N|بين": {
+   "rank": 54,
+   "count": 266
+  },
+  "أَتَى|V|أتي": {
+   "rank": 55,
+   "count": 264
+  },
+  "كِتاب|N|كتب": {
+   "rank": 56,
+   "count": 260
+  },
+  "حَقّ|N|حقق": {
+   "rank": 57,
+   "count": 247
+  },
+  "ن|P|": {
+   "rank": 58,
+   "count": 243
+  },
+  "قَبْل|N|قبل": {
+   "rank": 59,
+   "count": 242
+  },
+  "ناس|N|أنس": {
+   "rank": 60,
+   "count": 241
+  },
+  "شاءَ|V|شيأ": {
+   "rank": 61,
+   "count": 236
+  },
+  "أَيّ|N|أيي": {
+   "rank": 62,
+   "count": 215
+  },
+  "مُؤْمِن|N|أمن": {
+   "rank": 63,
+   "count": 202
+  },
+  "لَو|P|": {
+   "rank": 64,
+   "count": 201
+  },
+  "بَعْد|N|بعد": {
+   "rank": 65,
+   "count": 199
+  },
+  "عِند|N|عند": {
+   "rank": 66,
+   "count": 197
+  },
+  "خَلَقَ|V|خلق": {
+   "rank": 67,
+   "count": 184
+  },
+  "أَنزَلَ|V|نزل": {
+   "rank": 68,
+   "count": 183
+  },
+  "خَيْر|N|خير": {
+   "rank": 69,
+   "count": 178
+  },
+  "سَبِيل|N|سبل": {
+   "rank": 70,
+   "count": 176
+  },
+  "كَذَّبَ|V|كذب": {
+   "rank": 71,
+   "count": 176
+  },
+  "دَعا|V|دعو": {
+   "rank": 72,
+   "count": 170
+  },
+  "أَمْر|N|أمر": {
+   "rank": 73,
+   "count": 166
+  },
+  "اتَّقَى|V|وقي": {
+   "rank": 74,
+   "count": 166
+  },
+  "مَع|N|": {
+   "rank": 75,
+   "count": 164
+  },
+  "عَلِيم|N|علم": {
+   "rank": 76,
+   "count": 163
+  },
+  "بَعْض|N|بعض": {
+   "rank": 77,
+   "count": 157
+  },
+  "ذُو|N|": {
+   "rank": 78,
+   "count": 156
+  },
+  "كافِر|N|كفر": {
+   "rank": 79,
+   "count": 156
+  },
+  "آخِر|N|أخر": {
+   "rank": 80,
+   "count": 155
+  },
+  "لَمّا|N|": {
+   "rank": 81,
+   "count": 154
+  },
+  "إِلٰه|N|أله": {
+   "rank": 82,
+   "count": 147
+  },
+  "جَنَّة|N|جنن": {
+   "rank": 83,
+   "count": 147
+  },
+  "غَيْر|N|غير": {
+   "rank": 84,
+   "count": 147
+  },
+  "نار|N|نور": {
+   "rank": 85,
+   "count": 145
+  },
+  "دُون|N|دون": {
+   "rank": 86,
+   "count": 144
+  },
+  "هَدَى|V|هدي": {
+   "rank": 87,
+   "count": 144
+  },
+  "حَتَّى|P|": {
+   "rank": 88,
+   "count": 142
+  },
+  "أَرادَ|V|رود": {
+   "rank": 89,
+   "count": 139
+  },
+  "أَم|P|": {
+   "rank": 90,
+   "count": 137
+  },
+  "اتَّبَعَ|V|تبع": {
+   "rank": 91,
+   "count": 136
+  },
+  "مُوسَى|N|": {
+   "rank": 92,
+   "count": 136
+  },
+  "قَلْب|N|قلب": {
+   "rank": 93,
+   "count": 132
+  },
+  "عَبْد|N|عبد": {
+   "rank": 94,
+   "count": 131
+  },
+  "أَرْسَلَ|V|رسل": {
+   "rank": 95,
+   "count": 130
+  },
+  "ظالِم|N|ظلم": {
+   "rank": 96,
+   "count": 129
+  },
+  "لَعَلّ|P|": {
+   "rank": 97,
+   "count": 129
+  },
+  "أَخَذَ|V|أخذ": {
+   "rank": 98,
+   "count": 127
+  },
+  "أَهْل|N|أهل": {
+   "rank": 99,
+   "count": 127
+  },
+  "بَل|P|": {
+   "rank": 100,
+   "count": 127
+  },
+  "اتَّخَذَ|V|أخذ": {
+   "rank": 101,
+   "count": 124
+  },
+  "عَبَدَ|V|عبد": {
+   "rank": 102,
+   "count": 122
+  },
+  "يَد|N|يدي": {
+   "rank": 103,
+   "count": 120
+  },
+  "س|P|": {
+   "rank": 104,
+   "count": 119
+  },
+  "مُبِين|N|بين": {
+   "rank": 105,
+   "count": 119
+  },
+  "رَحِيم|N|رحم": {
+   "rank": 106,
+   "count": 116
+  },
+  "دُنْيا|N|دنو": {
+   "rank": 107,
+   "count": 115
+  },
+  "رَحْمَة|N|رحم": {
+   "rank": 108,
+   "count": 114
+  },
+  "ظَلَمَ|V|ظلم": {
+   "rank": 109,
+   "count": 110
+  },
+  "عَظِيم|N|عظم": {
+   "rank": 110,
+   "count": 107
+  },
+  "سَأَلَ|V|سأل": {
+   "rank": 111,
+   "count": 106
+  },
+  "لَن|P|": {
+   "rank": 112,
+   "count": 106
+  },
+  "وَجَدَ|V|وجد": {
+   "rank": 113,
+   "count": 106
+  },
+  "أَجْر|N|أجر": {
+   "rank": 114,
+   "count": 105
+  },
+  "عِلْم|N|علم": {
+   "rank": 115,
+   "count": 105
+  },
+  "عَزِيز|N|عزز": {
+   "rank": 116,
+   "count": 101
+  },
+  "أَخْرَجَ|V|خرج": {
+   "rank": 117,
+   "count": 99
+  },
+  "حَكِيم|N|حكم": {
+   "rank": 118,
+   "count": 97
+  },
+  "أَكَلَ|V|أكل": {
+   "rank": 119,
+   "count": 93
+  },
+  "هَل|P|": {
+   "rank": 120,
+   "count": 93
+  },
+  "دِين|N|دين": {
+   "rank": 121,
+   "count": 92
+  },
+  "قَوْل|N|قول": {
+   "rank": 122,
+   "count": 92
+  },
+  "غَفُور|N|غفر": {
+   "rank": 123,
+   "count": 91
+  },
+  "لَيْسَ|V|ليس": {
+   "rank": 124,
+   "count": 89
+  },
+  "شَيْطان|N|شطن": {
+   "rank": 125,
+   "count": 88
+  },
+  "فَعَلَ|V|فعل": {
+   "rank": 126,
+   "count": 88
+  },
+  "مَثَل|N|مثل": {
+   "rank": 127,
+   "count": 88
+  },
+  "مَلَك|N|ملك": {
+   "rank": 128,
+   "count": 88
+  },
+  "نَظَرَ|V|نظر": {
+   "rank": 129,
+   "count": 87
+  },
+  "مال|N|مول": {
+   "rank": 130,
+   "count": 86
+  },
+  "وَلِيّ|N|ولي": {
+   "rank": 131,
+   "count": 86
+  },
+  "هُدًى|N|هدي": {
+   "rank": 132,
+   "count": 85
+  },
+  "ذَكَرَ|V|ذكر": {
+   "rank": 133,
+   "count": 84
+  },
+  "فَضْل|N|فضل": {
+   "rank": 134,
+   "count": 84
+  },
+  "لَيْل|N|ليل": {
+   "rank": 135,
+   "count": 84
+  },
+  "خافَ|V|خوف": {
+   "rank": 136,
+   "count": 83
+  },
+  "صَلاة|N|صلو": {
+   "rank": 137,
+   "count": 83
+  },
+  "قَتَلَ|V|قتل": {
+   "rank": 138,
+   "count": 83
+  },
+  "كَيْف|N|كيف": {
+   "rank": 139,
+   "count": 83
+  },
+  "أَوَّل|N|أول": {
+   "rank": 140,
+   "count": 82
+  },
+  "أَكْثَر|N|كثر": {
+   "rank": 141,
+   "count": 80
+  },
+  "بُنَىّ|N|بني": {
+   "rank": 142,
+   "count": 80
+  },
+  "رَجَعَ|V|رجع": {
+   "rank": 143,
+   "count": 79
+  },
+  "أَصْحاب|N|صحب": {
+   "rank": 144,
+   "count": 78
+  },
+  "تَوَلَّى|V|ولي": {
+   "rank": 145,
+   "count": 78
+  },
+  "سَمِعَ|V|سمع": {
+   "rank": 146,
+   "count": 78
+  },
+  "أَمَرَ|V|أمر": {
+   "rank": 147,
+   "count": 77
+  },
+  "جَهَنَّم|N|": {
+   "rank": 148,
+   "count": 77
+  },
+  "حَياة|N|حيي": {
+   "rank": 149,
+   "count": 76
+  },
+  "دَخَلَ|V|دخل": {
+   "rank": 150,
+   "count": 76
+  },
+  "ذِكْر|N|ذكر": {
+   "rank": 151,
+   "count": 76
+  },
+  "زَوْج|N|زوج": {
+   "rank": 152,
+   "count": 76
+  },
+  "أَخ|N|أخو": {
+   "rank": 153,
+   "count": 75
+  },
+  "لَوْلا|P|": {
+   "rank": 154,
+   "count": 75
+  },
+  "مِثْل|N|مثل": {
+   "rank": 155,
+   "count": 75
+  },
+  "نَبِيّ|N|نبأ": {
+   "rank": 156,
+   "count": 75
+  },
+  "أَحَد|N|أحد": {
+   "rank": 157,
+   "count": 74
+  },
+  "خالِد|N|خلد": {
+   "rank": 158,
+   "count": 74
+  },
+  "صالِح|N|صلح": {
+   "rank": 159,
+   "count": 74
+  },
+  "فِرْعَوْن|N|": {
+   "rank": 160,
+   "count": 74
+  },
+  "جَزَى|V|جزي": {
+   "rank": 161,
+   "count": 73
+  },
+  "عالَم|N|علم": {
+   "rank": 162,
+   "count": 73
+  },
+  "أَطاعَ|V|طوع": {
+   "rank": 163,
+   "count": 72
+  },
+  "أَلِيم|N|ألم": {
+   "rank": 164,
+   "count": 72
+  },
+  "أَوْحَى|V|وحي": {
+   "rank": 165,
+   "count": 72
+  },
+  "وَجْه|N|وجه": {
+   "rank": 166,
+   "count": 72
+  },
+  "أَشْرَكَ|V|شرك": {
+   "rank": 167,
+   "count": 71
+  },
+  "أَلْقَى|V|لقي": {
+   "rank": 168,
+   "count": 71
+  },
+  "إِنسان|N|أنس": {
+   "rank": 169,
+   "count": 71
+  },
+  "بَيِّنَة|N|بين": {
+   "rank": 170,
+   "count": 71
+  },
+  "عَمَل|N|عمل": {
+   "rank": 171,
+   "count": 71
+  },
+  "آخَر|N|أخر": {
+   "rank": 172,
+   "count": 70
+  },
+  "قَلِيل|N|قلل": {
+   "rank": 173,
+   "count": 70
+  },
+  "قُرْءان|N|قرأ": {
+   "rank": 174,
+   "count": 70
+  },
+  "قِيامَة|N|قوم": {
+   "rank": 175,
+   "count": 70
+  },
+  "وَعَدَ|V|وعد": {
+   "rank": 176,
+   "count": 70
+  },
+  "إِبْراهِيم|N|": {
+   "rank": 177,
+   "count": 69
+  },
+  "أَنفَقَ|V|نفق": {
+   "rank": 178,
+   "count": 68
+  },
+  "بَيْت|N|بيت": {
+   "rank": 179,
+   "count": 65
+  },
+  "غَفَرَ|V|غفر": {
+   "rank": 180,
+   "count": 65
+  },
+  "لٰكِن|P|": {
+   "rank": 181,
+   "count": 65
+  },
+  "لٰكِنّ|P|": {
+   "rank": 182,
+   "count": 65
+  },
+  "يَمِين|N|يمن": {
+   "rank": 183,
+   "count": 65
+  },
+  "آباء|N|أبو": {
+   "rank": 184,
+   "count": 64
+  },
+  "أَحْبَبْ|V|حبب": {
+   "rank": 185,
+   "count": 64
+  },
+  "أَصابَ|V|صوب": {
+   "rank": 186,
+   "count": 64
+  },
+  "أَضَلَّ|V|ضلل": {
+   "rank": 187,
+   "count": 64
+  },
+  "أُمَّة|N|أمم": {
+   "rank": 188,
+   "count": 64
+  },
+  "ابْن|N|بني": {
+   "rank": 189,
+   "count": 63
+  },
+  "تابَ|V|توب": {
+   "rank": 190,
+   "count": 63
+  },
+  "كَثِير|N|كثر": {
+   "rank": 191,
+   "count": 63
+  },
+  "ماء|N|موه": {
+   "rank": 192,
+   "count": 63
+  },
+  "صالِحَة|N|صلح": {
+   "rank": 193,
+   "count": 62
+  },
+  "كَسَبَ|V|كسب": {
+   "rank": 194,
+   "count": 62
+  },
+  "نَزَّلَ|V|نزل": {
+   "rank": 195,
+   "count": 62
+  },
+  "تَلَى|V|تلو": {
+   "rank": 196,
+   "count": 61
+  },
+  "رَزَقَ|V|رزق": {
+   "rank": 197,
+   "count": 61
+  },
+  "صادِق|N|صدق": {
+   "rank": 198,
+   "count": 59
+  },
+  "قَضَى|V|قضي": {
+   "rank": 199,
+   "count": 59
+  },
+  "نَصَرَ|V|نصر": {
+   "rank": 200,
+   "count": 59
+  },
+  "نِساء|N|نسو": {
+   "rank": 201,
+   "count": 59
+  },
+  "سَيِّئَة|N|سوأ": {
+   "rank": 202,
+   "count": 58
+  },
+  "صَبَرَ|V|صبر": {
+   "rank": 203,
+   "count": 58
+  },
+  "نَذِير|N|نذر": {
+   "rank": 204,
+   "count": 58
+  },
+  "جَرَيْ|V|جري": {
+   "rank": 205,
+   "count": 57
+  },
+  "رَحْمٰن|N|رحم": {
+   "rank": 206,
+   "count": 57
+  },
+  "عَيْن|N|عين": {
+   "rank": 207,
+   "count": 57
+  },
+  "قَرْيَة|N|قري": {
+   "rank": 208,
+   "count": 57
+  },
+  "نَهار|N|نهر": {
+   "rank": 209,
+   "count": 57
+  },
+  "شَدِيد|N|شدد": {
+   "rank": 210,
+   "count": 56
+  },
+  "شَهِيد|N|شهد": {
+   "rank": 211,
+   "count": 56
+  },
+  "مَسَّ|V|مسس": {
+   "rank": 212,
+   "count": 56
+  },
+  "وَلَد|N|ولد": {
+   "rank": 213,
+   "count": 56
+  },
+  "أَمّا|P|": {
+   "rank": 214,
+   "count": 55
+  },
+  "رِزْق|N|رزق": {
+   "rank": 215,
+   "count": 55
+  },
+  "ضَرَبَ|V|ضرب": {
+   "rank": 216,
+   "count": 55
+  },
+  "أَقامَ|V|قوم": {
+   "rank": 217,
+   "count": 54
+  },
+  "قاتَلَ|V|قتل": {
+   "rank": 218,
+   "count": 54
+  },
+  "نَهَر|N|نهر": {
+   "rank": 219,
+   "count": 54
+  },
+  "جَمِيع|N|جمع": {
+   "rank": 220,
+   "count": 53
+  },
+  "خَرَجَ|V|خرج": {
+   "rank": 221,
+   "count": 53
+  },
+  "ضَلَّ|V|ضلل": {
+   "rank": 222,
+   "count": 53
+  },
+  "أَجَل|N|أجل": {
+   "rank": 223,
+   "count": 52
+  },
+  "بَعَثَ|V|بعث": {
+   "rank": 224,
+   "count": 52
+  },
+  "خَلْق|N|خلق": {
+   "rank": 225,
+   "count": 52
+  },
+  "مُجْرِم|N|جرم": {
+   "rank": 226,
+   "count": 52
+  },
+  "أَحْيا|V|حيي": {
+   "rank": 227,
+   "count": 51
+  },
+  "أَهْلَكَ|V|هلك": {
+   "rank": 228,
+   "count": 51
+  },
+  "بَصِير|N|بصر": {
+   "rank": 229,
+   "count": 51
+  },
+  "تَحْت|N|تحت": {
+   "rank": 230,
+   "count": 51
+  },
+  "تَذَكَّرَ|V|ذكر": {
+   "rank": 231,
+   "count": 51
+  },
+  "افْتَرَى|V|فري": {
+   "rank": 232,
+   "count": 50
+  },
+  "سُوء|N|سوأ": {
+   "rank": 233,
+   "count": 50
+  },
+  "عَدُوّ|N|عدو": {
+   "rank": 234,
+   "count": 50
+  },
+  "مَوْت|N|موت": {
+   "rank": 235,
+   "count": 50
+  },
+  "نِعْمَة|N|نعم": {
+   "rank": 236,
+   "count": 50
+  },
+  "أَعْلَم|N|علم": {
+   "rank": 237,
+   "count": 49
+  },
+  "زادَ|V|زيد": {
+   "rank": 238,
+   "count": 49
+  },
+  "عَقَلُ|V|عقل": {
+   "rank": 239,
+   "count": 49
+  },
+  "غَيْب|N|غيب": {
+   "rank": 240,
+   "count": 49
+  },
+  "كَتَبَ|V|كتب": {
+   "rank": 241,
+   "count": 49
+  },
+  "مُتَّقي|N|وقي": {
+   "rank": 242,
+   "count": 49
+  },
+  "وَعْد|N|وعد": {
+   "rank": 243,
+   "count": 49
+  },
+  "بَصَر|N|بصر": {
+   "rank": 244,
+   "count": 48
+  },
+  "دار|N|دور": {
+   "rank": 245,
+   "count": 48
+  },
+  "ساعَة|N|سوع": {
+   "rank": 246,
+   "count": 48
+  },
+  "مُلْك|N|ملك": {
+   "rank": 247,
+   "count": 48
+  },
+  "سَمِيع|N|سمع": {
+   "rank": 248,
+   "count": 47
+  },
+  "ظَنَّ|V|ظنن": {
+   "rank": 249,
+   "count": 47
+  },
+  "أَب|N|أبو": {
+   "rank": 250,
+   "count": 46
+  },
+  "شَكَرَ|V|شكر": {
+   "rank": 251,
+   "count": 46
+  },
+  "نَبَّأَ|V|نبأ": {
+   "rank": 252,
+   "count": 46
+  },
+  "إِيمان|N|أمن": {
+   "rank": 253,
+   "count": 45
+  },
+  "حَكَمَ|V|حكم": {
+   "rank": 254,
+   "count": 45
+  },
+  "خَبِير|N|خبر": {
+   "rank": 255,
+   "count": 45
+  },
+  "صِراط|N|صرط": {
+   "rank": 256,
+   "count": 45
+  },
+  "قَدِير|N|قدر": {
+   "rank": 257,
+   "count": 45
+  },
+  "يَذَرَ|V|وذر": {
+   "rank": 258,
+   "count": 45
+  },
+  "أَنذَرَ|V|نذر": {
+   "rank": 259,
+   "count": 44
+  },
+  "حَسِبَ|V|حسب": {
+   "rank": 260,
+   "count": 44
+  },
+  "شَهِدَ|V|شهد": {
+   "rank": 261,
+   "count": 44
+  },
+  "صَدْر|N|صدر": {
+   "rank": 262,
+   "count": 44
+  },
+  "مَلَكَتْ|V|ملك": {
+   "rank": 263,
+   "count": 44
+  },
+  "مُشْرِك|N|شرك": {
+   "rank": 264,
+   "count": 44
+  },
+  "نادَى|V|ندي": {
+   "rank": 265,
+   "count": 44
+  },
+  "إِسْرائِيل|N|": {
+   "rank": 266,
+   "count": 43
+  },
+  "حَمْد|N|حمد": {
+   "rank": 267,
+   "count": 43
+  },
+  "نُوح|N|": {
+   "rank": 268,
+   "count": 43
+  },
+  "نُور|N|نور": {
+   "rank": 269,
+   "count": 43
+  },
+  "أُدْخِلَ|V|دخل": {
+   "rank": 270,
+   "count": 42
+  },
+  "اسْتَطاعَ|V|طوع": {
+   "rank": 271,
+   "count": 42
+  },
+  "جَزاء|N|جزي": {
+   "rank": 272,
+   "count": 42
+  },
+  "سَبَّحَ|V|سبح": {
+   "rank": 273,
+   "count": 42
+  },
+  "سَلام|N|سلم": {
+   "rank": 274,
+   "count": 42
+  },
+  "سَوْف|P|": {
+   "rank": 275,
+   "count": 42
+  },
+  "كَلِمَة|N|كلم": {
+   "rank": 276,
+   "count": 42
+  },
+  "بَحْر|N|بحر": {
+   "rank": 277,
+   "count": 41
+  },
+  "حَمَلَ|V|حمل": {
+   "rank": 278,
+   "count": 41
+  },
+  "سُبْحان|N|سبح": {
+   "rank": 279,
+   "count": 41
+  },
+  "عَذَّبَ|V|عذب": {
+   "rank": 280,
+   "count": 41
+  },
+  "عَلَّمَ|V|علم": {
+   "rank": 281,
+   "count": 41
+  },
+  "فَوْق|N|فوق": {
+   "rank": 282,
+   "count": 41
+  },
+  "أَرَيْ|V|رأي": {
+   "rank": 283,
+   "count": 40
+  },
+  "إِذا|P|": {
+   "rank": 284,
+   "count": 40
+  },
+  "اسْتَغْفَرَ|V|غفر": {
+   "rank": 285,
+   "count": 40
+  },
+  "اسْتَكْبَرَ|V|كبر": {
+   "rank": 286,
+   "count": 40
+  },
+  "اهْتَدَى|V|هدي": {
+   "rank": 287,
+   "count": 40
+  },
+  "بَلَغَ|V|بلغ": {
+   "rank": 288,
+   "count": 40
+  },
+  "بِئْسَ|V|بأس": {
+   "rank": 289,
+   "count": 40
+  },
+  "تَرَكَ|V|ترك": {
+   "rank": 290,
+   "count": 40
+  },
+  "تَوَكَّلْ|V|وكل": {
+   "rank": 291,
+   "count": 40
+  },
+  "خَشِيَ|V|خشي": {
+   "rank": 292,
+   "count": 40
+  },
+  "شَرِيك|N|شرك": {
+   "rank": 293,
+   "count": 40
+  },
+  "كَبِير|N|كبر": {
+   "rank": 294,
+   "count": 40
+  },
+  "وَيْل|N|": {
+   "rank": 295,
+   "count": 40
+  },
+  "إِذْن|N|أذن": {
+   "rank": 296,
+   "count": 39
+  },
+  "اسْم|N|سمو": {
+   "rank": 297,
+   "count": 39
+  },
+  "جَبَل|N|جبل": {
+   "rank": 298,
+   "count": 39
+  },
+  "حَرَّمَ|V|حرم": {
+   "rank": 299,
+   "count": 39
+  },
+  "حِساب|N|حسب": {
+   "rank": 300,
+   "count": 39
+  }
+ }
+}

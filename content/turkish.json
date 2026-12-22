@@ -1,0 +1,326 @@
+{
+ "topics": [
+  {
+   "id": "de-da",
+   "title": "de / da",
+   "rule": "„De/da“ mit der Bedeutung „auch“ schreibt man getrennt, und es wird nie zu te/ta. Die Endung -de/-da für einen Ort wird angehängt. Probe: Lass es weg. Bleibt der Satz sinnvoll, schreibst du es getrennt."
+  },
+  {
+   "id": "ki",
+   "title": "ki",
+   "rule": "Das Bindewort „ki“ steht getrennt. Angehängt wird nur die Endung -ki (evdeki, benimki). Einige Bindewörter sind fest zusammengewachsen: belki, çünkü, hâlbuki, mademki, meğerki, oysaki, sanki, illaki."
+  },
+  {
+   "id": "mi",
+   "title": "Fragepartikel mi",
+   "rule": "mi/mı/mu/mü steht immer getrennt vom Wort davor. Die Personalendung danach wird an die Partikel angehängt: geliyor musun."
+  },
+  {
+   "id": "rechtschreibung",
+   "title": "Häufig falsch geschrieben",
+   "rule": "Hier geht es um Wörter, die man oft anders hört oder schreibt, als es das Wörterbuch der TDK vorgibt."
+  },
+  {
+   "id": "e-mail",
+   "title": "Formelle E-Mails",
+   "rule": "Wichtig sind die passende Anrede, klare Sätze ohne Doppelungen und ein Schluss, der zum Empfänger passt."
+  },
+  {
+   "id": "wortschatz",
+   "title": "Gehobener Wortschatz",
+   "rule": "Viele gehobene Wörter stammen aus dem Arabischen. Ihre Wurzeln helfen dir in beiden Sprachen."
+  },
+  {
+   "id": "redewendungen",
+   "title": "Redewendungen",
+   "rule": "Feste Wendungen ändert man nicht. Achte auf den genauen Wortlaut."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "de-da-1",
+   "topic": "de-da",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Ich komme auch.“ Welche Schreibung ist richtig?",
+   "answer": "Ben de geliyorum.",
+   "wrong": [
+    "Bende geliyorum.",
+    "Ben te geliyorum."
+   ],
+   "explanation": "„de“ heißt hier „auch“ und steht getrennt. „Bende“ bedeutet „bei mir“."
+  },
+  {
+   "id": "de-da-2",
+   "topic": "de-da",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Mein Handy ist zu Hause geblieben.“ Welche Schreibung ist richtig?",
+   "answer": "Telefonum evde kaldı.",
+   "wrong": [
+    "Telefonum ev de kaldı.",
+    "Telefonum evte kaldı."
+   ],
+   "explanation": "Hier gibt -de den Ort an und wird angehängt. Nach dem stimmhaften v steht -de, nicht -te."
+  },
+  {
+   "id": "de-da-3",
+   "topic": "de-da",
+   "kind": "input",
+   "lang": "tr",
+   "prompt": "Schreibe richtig: „onuda çağırdım“ (ich habe auch ihn gerufen)",
+   "answer": "onu da çağırdım",
+   "explanation": "„da“ heißt hier „auch“, also getrennt: onu da."
+  },
+  {
+   "id": "ki-1",
+   "topic": "ki",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Ich habe gehört, dass du geheiratet hast.“ Welche Schreibung ist richtig?",
+   "answer": "Duydum ki evlenmişsin.",
+   "wrong": [
+    "Duydumki evlenmişsin.",
+    "Duydum kı evlenmişsin."
+   ],
+   "explanation": "Das Bindewort „ki“ steht getrennt und richtet sich nicht nach der Vokalharmonie."
+  },
+  {
+   "id": "ki-2",
+   "topic": "ki",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Das Buch auf dem Tisch“: Welche Schreibung ist richtig?",
+   "answer": "masadaki kitap",
+   "wrong": [
+    "masada ki kitap",
+    "masadakı kitap"
+   ],
+   "explanation": "Hier ist -ki eine Endung, die aus „auf dem Tisch“ eine Beschreibung macht. Sie wird angehängt und bleibt meist -ki."
+  },
+  {
+   "id": "ki-3",
+   "topic": "ki",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Welches dieser Wörter ist richtig zusammengeschrieben?",
+   "answer": "mademki",
+   "wrong": [
+    "demekki",
+    "yeterki"
+   ],
+   "explanation": "„Mademki“ gehört zu den festen Ausnahmen. „Demek ki“ und „yeter ki“ schreibt man getrennt."
+  },
+  {
+   "id": "mi-1",
+   "topic": "mi",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Kommst du?“ Welche Schreibung ist richtig?",
+   "answer": "Geliyor musun?",
+   "wrong": [
+    "Geliyormusun?",
+    "Geliyor mu sun?"
+   ],
+   "explanation": "Die Fragepartikel steht getrennt vom Verb, die Personalendung hängt an der Partikel."
+  },
+  {
+   "id": "mi-2",
+   "topic": "mi",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Wirklich sehr schön“: Welche Schreibung ist richtig?",
+   "answer": "güzel mi güzel",
+   "wrong": [
+    "güzelmi güzel",
+    "güzel mı güzel"
+   ],
+   "explanation": "Auch wenn „mi“ nur verstärkt und nicht fragt, steht es getrennt. Nach dem Vokal e heißt es mi."
+  },
+  {
+   "id": "mi-3",
+   "topic": "mi",
+   "kind": "input",
+   "lang": "tr",
+   "prompt": "Schreibe richtig: „okudunmu“ (hast du gelesen)",
+   "answer": "okudun mu",
+   "explanation": "Die Fragepartikel steht immer getrennt: okudun mu."
+  },
+  {
+   "id": "recht-1",
+   "topic": "rechtschreibung",
+   "kind": "input",
+   "lang": "tr",
+   "prompt": "Schreibe richtig: „herşey“ (alles)",
+   "answer": "her şey",
+   "explanation": "„Şey“ schreibt man immer getrennt: her şey, bir şey, çok şey."
+  },
+  {
+   "id": "recht-2",
+   "topic": "rechtschreibung",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Welche Schreibung ist richtig?",
+   "answer": "yalnız",
+   "wrong": [
+    "yanlız",
+    "yalınız"
+   ],
+   "explanation": "„Yalnız“ kommt von „yalın“. Bei „yanlış“ (von „yanılmak“) steht das n dagegen vor dem l."
+  },
+  {
+   "id": "recht-3",
+   "topic": "rechtschreibung",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "„Einige“: Welche Schreibung ist richtig?",
+   "answer": "birkaç",
+   "wrong": [
+    "bir kaç",
+    "bi kaç"
+   ],
+   "explanation": "„Birkaç“ ist ein fest zusammengewachsenes Wort."
+  },
+  {
+   "id": "recht-4",
+   "topic": "rechtschreibung",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Welche Schreibung ist richtig?",
+   "answer": "sürpriz",
+   "wrong": [
+    "süpriz",
+    "sürpiriz"
+   ],
+   "explanation": "Das Wort kommt vom französischen „surprise“. Das erste r wird beim Sprechen oft verschluckt."
+  },
+  {
+   "id": "mail-1",
+   "topic": "e-mail",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Du schreibst an eine Firma und kennst den Empfänger nicht. Welche Anrede passt?",
+   "answer": "Sayın Yetkili,",
+   "wrong": [
+    "Sevgili Yetkili,",
+    "Merhabalar Yetkili,"
+   ],
+   "explanation": "„Sayın“ ist die formelle Anrede. „Sevgili“ ist persönlich, „Merhabalar“ zu locker."
+  },
+  {
+   "id": "mail-2",
+   "topic": "e-mail",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Du schreibst an eine übergeordnete Behörde. Welcher Schluss passt nach den Regeln des Amtsschreibens?",
+   "answer": "Bilgilerinize arz ederim.",
+   "wrong": [
+    "Bilgilerinize rica ederim.",
+    "Bilginiz olsun."
+   ],
+   "explanation": "Nach oben schreibt man „arz ederim“, nach unten „rica ederim“. „Bilginiz olsun“ ist umgangssprachlich."
+  },
+  {
+   "id": "mail-3",
+   "topic": "e-mail",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Welcher Satz enthält keine überflüssige Doppelung?",
+   "answer": "Yanıtınızı yaklaşık üç gün içinde bekliyorum.",
+   "wrong": [
+    "Yanıtınızı yaklaşık üç gün kadar içinde bekliyorum.",
+    "Yanıtınızı aşağı yukarı üç gün kadar içinde bekliyorum."
+   ],
+   "explanation": "„Yaklaşık“, „aşağı yukarı“ und „kadar“ bedeuten hier alle „ungefähr“. Eines davon genügt."
+  },
+  {
+   "id": "wort-1",
+   "topic": "wortschatz",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Welcher gehobene Ausdruck bedeutet „etkilemek“?",
+   "answer": "tesir etmek",
+   "wrong": [
+    "teşrif etmek",
+    "tasvir etmek"
+   ],
+   "explanation": "„Tesir“ ist die Wirkung. „Teşrif etmek“ heißt „beehren“, „tasvir etmek“ heißt „schildern“."
+  },
+  {
+   "id": "wort-2",
+   "topic": "wortschatz",
+   "kind": "choice",
+   "lang": "de",
+   "prompt": "Was bedeutet „müteşekkir“?",
+   "answer": "dankbar",
+   "wrong": [
+    "zusammengesetzt",
+    "betroffen"
+   ],
+   "explanation": "„Müteşekkir“ gehört zu „şükür, teşekkür“. „Zusammengesetzt“ heißt „müteşekkil“, „betroffen“ heißt „müteessir“."
+  },
+  {
+   "id": "rede-1",
+   "topic": "redewendungen",
+   "kind": "choice",
+   "lang": "de",
+   "prompt": "Was bedeutet „kulak misafiri olmak“?",
+   "answer": "Ein Gespräch zufällig mithören",
+   "wrong": [
+    "Schlecht hören",
+    "Unangemeldet zu Besuch kommen"
+   ],
+   "explanation": "Wörtlich „Ohrengast sein“: Man hört etwas mit, das nicht für einen bestimmt war."
+  },
+  {
+   "id": "rede-2",
+   "topic": "redewendungen",
+   "kind": "choice",
+   "lang": "tr",
+   "prompt": "Ergänze: „Damlaya damlaya … olur.“",
+   "answer": "göl",
+   "wrong": [
+    "sel",
+    "deniz"
+   ],
+   "explanation": "Das Sprichwort lautet „Damlaya damlaya göl olur“: Auch kleine Beträge summieren sich."
+  }
+ ],
+ "writing": [
+  {
+   "id": "schreiben-frist",
+   "title": "Fristverlängerung",
+   "task": "Schreibe eine formelle E-Mail an eine Behörde und bitte um eine Woche mehr Zeit für deine Unterlagen (5 bis 7 Sätze)."
+  },
+  {
+   "id": "schreiben-tag",
+   "title": "Dein Tag",
+   "task": "Beschreibe deinen gestrigen Tag. Verwende mindestens zweimal „de/da“ im Sinn von „auch“."
+  },
+  {
+   "id": "schreiben-meinung",
+   "title": "Eine Meinung",
+   "task": "Homeoffice oder Büro? Vertritt eine Meinung mit zwei Gründen und verwende „oysaki“ oder „hâlbuki“."
+  },
+  {
+   "id": "schreiben-beschwerde",
+   "title": "Sachliche Beschwerde",
+   "task": "Eine Bestellung kam beschädigt an. Schreibe dem Händler höflich, aber bestimmt."
+  },
+  {
+   "id": "schreiben-sprichwort",
+   "title": "Sprichwort erklären",
+   "task": "Erkläre „Damlaya damlaya göl olur“ an einem Beispiel aus deinem Leben."
+  },
+  {
+   "id": "schreiben-dank",
+   "title": "Dankschreiben",
+   "task": "Bedanke dich förmlich bei jemandem, der dir beruflich geholfen hat. Verwende „müteşekkir“."
+  },
+  {
+   "id": "schreiben-empfehlung",
+   "title": "Empfehlung",
+   "task": "Empfiehl ein Buch, einen Film oder einen Ort in gehobener Sprache (5 bis 7 Sätze)."
+  }
+ ]
+}
